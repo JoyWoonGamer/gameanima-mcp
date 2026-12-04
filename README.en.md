@@ -4,6 +4,8 @@
 
 **GameAnima is a verifiable game-design decision layer: sourced diagnosis, recomputable plans, and self-check criteria.**
 
+![GameAnima knowledge graph: linked design notes with hub-and-spoke navigation](assets/knowledge-graph.webp)
+
 This repository provides official access materials. The server side and knowledge assets are **not** open-sourced here, and self-hosting is not offered.
 
 简体中文：[README.md](README.md)

@@ -4,6 +4,8 @@
 
 **游戏魂（GameAnima）是可验证的游戏设计决策层：有出处的诊断、可复算的方案、自检判据。**
 
+![游戏魂知识图谱视图：设计条目互联成网，中心条目辐射导航](assets/knowledge-graph.webp)
+
 本仓库提供官方接入材料；服务端与知识资产不在本仓库公开，不提供自部署。
 
 English: [README.en.md](README.en.md)
