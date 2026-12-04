@@ -1,5 +1,7 @@
 # GameAnima MCP
 
+![version](https://img.shields.io/badge/version-0.1.1916-blue)
+
 > In the age of AI-assisted game production, what is missing most? The design document.
 
 **GameAnima is a verifiable game-design decision layer: sourced diagnosis, recomputable plans, and self-check criteria.**
@@ -23,7 +25,7 @@ Connect your own MCP client (Claude Code, Codex, Cursor, VS Code / Copilot, Herm
 
 ## Real examples
 
-The three demos below are real production call logs (verified 2026-12-05, service version `0.1.1910`, read from `ga_ping`) — not screenshots, not invented conversations. The demo prompts are original public prompts, labeled as such, and are not presented as real user cases:
+The three demos below are real production call logs (verified 2026-12-05, service version `0.1.1916`, read from `ga_ping`) — not screenshots, not invented conversations. The demo prompts are original public prompts, labeled as such, and are not presented as real user cases:
 
 1. [Symptom triage: idle-game D2 retention drop](examples/demos/01-symptom-triage.md)
 2. [Numeric recalculation: 560 points in 8 shots vs. a 1000-point target](examples/demos/02-numeric-recalc.md)
@@ -32,6 +34,8 @@ The three demos below are real production call logs (verified 2026-12-05, servic
 (The demos are written in Chinese: `examples/demos/`. English write-ups are pending review.)
 
 ## Quick start
+
+Official access docs (same entry as the "Connect MCP" button on gameanima.com): [gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)
 
 Prerequisite: a GameAnima account with MCP access permission (not every registered account has access immediately).
 

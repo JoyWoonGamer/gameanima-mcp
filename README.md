@@ -1,5 +1,7 @@
 # 游戏魂 MCP · GameAnima MCP
 
+![version](https://img.shields.io/badge/version-0.1.1916-blue)
+
 > AI助力游戏制作时代，最缺的是什么？是策划案。
 
 **游戏魂（GameAnima）是可验证的游戏设计决策层：有出处的诊断、可复算的方案、自检判据。**
@@ -23,7 +25,7 @@ English: [README.en.md](README.en.md)
 
 ## 真实示例
 
-以下三个演示均为真实生产调用记录（验证时点 2026-12-05，服务版本 `0.1.1910`，取自 `ga_ping` 现读），不是截图、不是编造对话：
+以下三个演示均为真实生产调用记录（验证时点 2026-12-05，服务版本 `0.1.1916`，取自 `ga_ping` 现读），不是截图、不是编造对话：
 
 1. [症状分诊：放置类游戏第二天留存下降](examples/demos/01-symptom-triage.md)——先诊断什么、查哪些有出处的条目
 2. [数值复算：8 发只中 560 分、目标 1000 分](examples/demos/02-numeric-recalc.md)——公式卡与变量表，以及事实不足时的诚实边界
@@ -32,6 +34,8 @@ English: [README.en.md](README.en.md)
 演示题均为原创公开题面，明确标注「演示题」，不包装为真实用户案例。
 
 ## 快速接入
+
+官方接入文档（与官网首页「接入 MCP」按钮同一入口）：[gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)
 
 前提：拥有游戏魂账户，并确认账户具有 MCP 访问权限（不承诺任一注册账户立刻可用）。
 

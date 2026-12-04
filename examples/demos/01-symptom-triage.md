@@ -1,6 +1,6 @@
 # 演示 1 · 症状分诊：放置类游戏第二天留存下降
 
-> **演示题**（原创公开题面，非真实用户案例）。真实生产调用记录，验证时点 2026-12-05，服务版本 `0.1.1910`（`ga_ping` 现读）。宿主：Hermes（个人密钥接入）。
+> **演示题**（原创公开题面，非真实用户案例）。真实生产调用记录，验证时点 2026-12-05，服务版本 `0.1.1916`（`ga_ping` 现读）。宿主：Hermes（个人密钥接入）。
 
 ## 用户问
 
@@ -11,10 +11,11 @@
 **第 1 步 `ga_route`**（意图路由）——返回候选工具族与用法形状：
 
 ```json
-{"ok": true, "tool": "ga_route",
+{"ok": true, "tool": "ga_route", "intent": "放置类游戏第二天留存下降，先诊断什么？",
  "candidates": [{"tool": "ga_design",
-   "why": "解决游戏设计怎么做：机制、关卡、剧情、玩法循环、留存、商业、测试……",
-   "skill_shape": {"steps": "说清设计问题→挑 1–2 个模块卡→只读最像的几篇",
+   "why": "解决游戏设计怎么做：机制、关卡、剧情、玩法循环、留存、商业、测试；非游戏设计先 ga_route 取迁移方法。给问题或模块，回「定义概述＋要点＋误区＋自检」卡；",
+   "skill_shape": {"defaults": "默认 module 自动判定、topic 可省",
+                   "steps": "说清设计问题→挑 1–2 个模块卡→只读最像的几篇",
                    "verify": "把卡里的判据对照当前设计，逐条打勾"}}]}
 ```
 
@@ -23,11 +24,12 @@
 | 条目 | 链接 | 证据等级 | 相关度 |
 |---|---|---|---|
 | 流失诊断 | gameanima.com/view/player-churn-diagnosis | B | 0.70 |
-| 游戏 A/B 实验与留存判断 | gameanima.com/view/game-ab-test-retention-decision | B | 0.65 |
-| 06 · 放置与转生系统 | gameanima.com/view/idle-reincarnation-system | B | 0.65 |
-| 留存动机 | gameanima.com/view/player-retention-motivation | B | 0.63 |
+| 游戏 A/B 实验与留存判断 | gameanima.com/view/game-ab-test-retention-decision | B | 0.6494 |
+| 运行时性能自适应降档：帧预算、热余量与可持续档位 | gameanima.com/view/runtime-performance-adaptive-scaling | — | 0.6484 |
+| 06 · 放置与转生系统 | gameanima.com/view/idle-reincarnation-system | B | 0.648 |
+| 每日挑战中期胜利巡游：死亡分布诊断、回放日志定位与版本门控改规则 | gameanima.com/view/daily-challenge-victory-lap-diagnosis | — | 0.6423 |
 
-（第 5 条为运行时性能条目，相关度 0.6484，与留存问题关联弱，如实保留不删。）
+（第 3、5 条——运行时性能自适应降档、每日挑战中期胜利巡游——与留存问题关联弱，如实保留不删。）
 
 检索信号现读：`vectors_stale=0`、双通道（vec＋ngram）各 5 条命中、`signal.judged=false`（信号比 0.467 低于阈值 0.5，工具如实标注「未判定」而非硬答）。
 

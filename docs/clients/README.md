@@ -8,7 +8,7 @@
 
 | 客户端 | 认证方式 | 配置入口 | 工具发现 | 只读查询 | 断开／撤权 | 验证时间 | 状态 | 已知限制 |
 |---|---|---|---|---|---|---|---|---|
-| Hermes | 个人密钥（`Authorization: Bearer` 请求头） | MCP 服务器配置 `url` + `headers` | ✅ `ga_ping` 返回 20 工具、版本 `0.1.1910`、`vectors_stale=0` | ✅ `ga_recall`／`ga_balance`／`ga_decide`／`ga_route` 真实调用成功 | 未测 | 2026-12-05 | **已验证** | 无 |
+| Hermes | 个人密钥（`Authorization: Bearer` 请求头） | MCP 服务器配置 `url` + `headers` | ✅ `ga_ping` 返回 20 工具、版本 `0.1.1916`、`vectors_stale=0` | ✅ `ga_recall`／`ga_balance`／`ga_decide`／`ga_route` 真实调用成功 | 未测 | 2026-12-05 | **已验证** | 无 |
 | Claude Code | 待测（OAuth 优先） | `.mcp.json` | — | — | — | — | 待验证 | — |
 | Codex | 待测（OAuth 优先） | `config.toml` | — | — | — | — | 待验证 | — |
 | Cursor | 待测 | MCP 设置面板 | — | — | — | — | 待验证 | — |
