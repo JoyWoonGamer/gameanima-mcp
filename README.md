@@ -6,7 +6,7 @@
 
 本仓库提供官方接入材料；服务端与知识资产不在本仓库公开，不提供自部署。
 
-English: [README.en.md（草稿，待人工审校）](README.en.md)
+English: [README.en.md](README.en.md)
 
 ## 它能做什么
 
