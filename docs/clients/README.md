@@ -38,6 +38,73 @@
 }
 ```
 
+### 各客户端配置格式示例
+
+> 以下为各客户端**公开的配置格式示例**（不含凭据）；「已验证」栏只标真实跑通的宿主，未验证客户端请以各自官方文档与实际版本为准，示例格式随客户端升级可能变化。
+
+**Claude Code**（项目根 `.mcp.json`，或 `claude mcp add --transport http gameanima https://gameanima.com/mcp`）：
+
+```json
+{
+  "mcpServers": {
+    "gameanima": {
+      "type": "http",
+      "url": "https://gameanima.com/mcp",
+      "headers": { "Authorization": "***" }
+    }
+  }
+}
+```
+
+**Codex**（`~/.codex/config.toml`）：
+
+```toml
+[mcp_servers.gameanima]
+url = "https://gameanima.com/mcp"
+```
+
+**Cursor**（`~/.cursor/mcp.json` 或项目 `.cursor/mcp.json`）：
+
+```json
+{
+  "mcpServers": {
+    "gameanima": {
+      "url": "https://gameanima.com/mcp"
+    }
+  }
+}
+```
+
+**VS Code／Copilot**（`.vscode/mcp.json`）：
+
+```json
+{
+  "servers": {
+    "gameanima": {
+      "type": "http",
+      "url": "https://gameanima.com/mcp"
+    }
+  }
+}
+```
+
+**opencode**（`opencode.json`）：
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "gameanima": {
+      "type": "remote",
+      "url": "https://gameanima.com/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Hermes／Qoder／WorkBuddy 等**：在各自 MCP 设置中填远程地址 `https://gameanima.com/mcp`；个人密钥方式按上表「url + headers」填写。
+
 ### OAuth 方式（推荐）
 
 支持 OAuth 的客户端直接添加远程地址 `https://gameanima.com/mcp`，浏览器完成授权（授权码＋PKCE，作用域 `mcp:access`）；令牌由客户端存储，配置中不放共享密钥。
