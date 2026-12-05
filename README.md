@@ -25,13 +25,7 @@ English: [README.en.md](README.en.md)
 
 ## 它怎么工作
 
-```mermaid
-flowchart LR
-    A["你的 MCP 客户端"] --> B["gameanima.com/mcp"]
-    B --> C["20 个工具"]
-    C --> D["知识池双检索"]
-    D --> E["带出处的回答"]
-```
+![它怎么工作：客户端 → gameanima.com/mcp → 20 个工具 → 知识池双检索 → 带出处的回答](assets/how-it-works.svg)
 
 认证走 OAuth 浏览器授权或个人密钥（见下「快速接入」）。全部工具的分类速览见 [docs/tools.md](docs/tools.md)；参数与返回结构以客户端内实际发现的工具 schema 为准。
 

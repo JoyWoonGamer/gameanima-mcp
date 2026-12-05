@@ -25,13 +25,7 @@ Connect your own MCP client (Claude Code, Codex, Cursor, VS Code / Copilot, Herm
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Your MCP client"] --> B["gameanima.com/mcp"]
-    B --> C["20 tools"]
-    C --> D["Dual-pool knowledge retrieval"]
-    D --> E["Sourced answers"]
-```
+![How it works: your MCP client → gameanima.com/mcp → 20 tools → dual-pool retrieval → sourced answers](assets/how-it-works.svg)
 
 Authentication is OAuth browser authorization or a personal key (see "Quick start" below). Full tool reference: [docs/tools.md](docs/tools.md) (Chinese); parameter details follow the tool schemas your client actually discovers.
 

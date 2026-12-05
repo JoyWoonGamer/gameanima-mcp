@@ -9,6 +9,8 @@
 - 新增演示 4 [来源自验](examples/demos/04-source-verification.md)：真实调用记录（`ga_sources`／`ga_read`／`ga_cite` 三步证据链），演示「谁写的、硬不硬、引文在哪」如何人工复核。
 - 新增演示 5 [方法卡与图谱邻居](examples/demos/05-method-cards-and-graph.md)：真实调用记录（`ga_design` 机制卡五段结构＋`ga_neighbors` 图谱真实连边 8 条），并如实保留信号「未判定」读数。
 - 新增 [docs/knowledge-base.md](docs/knowledge-base.md)：知识库规模快照（双池各 1187 条）、模块构成前 10、证据分级 A–D 与检索原理；中英 README 增「文档导航」表串起全部文档。
+- 「它怎么工作」流程图由 mermaid 改为静态矢量图 [assets/how-it-works.svg](assets/how-it-works.svg)（1180×190／2.5KB）：实测部分浏览器翻译扩展会改写 mermaid 源码导致渲染失败，静态图不受影响。
+- [docs/clients/README.md](docs/clients/README.md) 补各客户端配置格式示例（Claude Code／Codex／Cursor／VS Code／opencode 等，均不含凭据，标注以官方文档为准）。
 
 ## 0.1.1（2026-12-05，版本复验与仓库装潢）
 
