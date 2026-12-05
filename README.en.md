@@ -37,11 +37,12 @@ Authentication is OAuth browser authorization or a personal key (see "Quick star
 
 ## Real examples
 
-The three demos below are real production call logs (verified 2026-12-05, service version `0.1.1916`, read from `ga_ping`) — not screenshots, not invented conversations. The demo prompts are original public prompts, labeled as such, and are not presented as real user cases:
+The four demos below are real production call logs (verified 2026-12-05, service version `0.1.1916`, read from `ga_ping`) — not screenshots, not invented conversations. The demo prompts are original public prompts, labeled as such, and are not presented as real user cases:
 
 1. [Symptom triage: idle-game D2 retention drop](examples/demos/01-symptom-triage.md)
 2. [Numeric recalculation: 560 points in 8 shots vs. a 1000-point target](examples/demos/02-numeric-recalc.md)
 3. [System-rule trade-off: free vs. paid premium currency](examples/demos/03-system-tradeoff.md)
+4. [Source verification: who said it, how solid, where's the quote](examples/demos/04-source-verification.md) — a three-step evidence chain: authors & year, evidence tier, public URL & verbatim excerpt
 
 (The demos are written in Chinese: `examples/demos/`. English write-ups are pending review.)
 
