@@ -35,6 +35,18 @@ flowchart LR
 
 Authentication is OAuth browser authorization or a personal key (see "Quick start" below). Full tool reference: [docs/tools.md](docs/tools.md) (Chinese); parameter details follow the tool schemas your client actually discovers.
 
+## Documentation map
+
+| Document | What's inside |
+|---|---|
+| [docs/tools.md](docs/tools.md) | All 20 tools in five groups (Chinese) |
+| [docs/knowledge-base.md](docs/knowledge-base.md) | What's in the knowledge base: scale snapshot, modules, evidence tiers, retrieval (Chinese) |
+| [docs/faq.md](docs/faq.md) | FAQ: accounts, access, service boundaries, feedback (Chinese) |
+| [docs/clients/README.md](docs/clients/README.md) | Per-client config examples and verification status |
+| [docs/security-and-privacy.md](docs/security-and-privacy.md) | Data flow, permissions, privacy boundaries |
+| [examples/demos/](examples/demos/) | Five real production call demos |
+| [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) | Contributing, change log, vulnerability reports |
+
 ## Real examples
 
 The five demos below are real production call logs (verified 2026-12-05, service version `0.1.1916`, read from `ga_ping`) — not screenshots, not invented conversations. The demo prompts are original public prompts, labeled as such, and are not presented as real user cases:

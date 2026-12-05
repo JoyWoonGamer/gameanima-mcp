@@ -35,6 +35,18 @@ flowchart LR
 
 认证走 OAuth 浏览器授权或个人密钥（见下「快速接入」）。全部工具的分类速览见 [docs/tools.md](docs/tools.md)；参数与返回结构以客户端内实际发现的工具 schema 为准。
 
+## 文档导航
+
+| 文档 | 内容 |
+|---|---|
+| [docs/tools.md](docs/tools.md) | 20 个工具五类速览（检索与引用／决策与计算／方案台账／反馈与评价／连接与自检） |
+| [docs/knowledge-base.md](docs/knowledge-base.md) | 知识库里有什么：规模快照、模块构成、证据分级、检索原理 |
+| [docs/faq.md](docs/faq.md) | 常见问题：账户与权限、接入与工具、服务边界、反馈 |
+| [docs/clients/README.md](docs/clients/README.md) | 分客户端配置示例与验证状态表 |
+| [docs/security-and-privacy.md](docs/security-and-privacy.md) | 数据流向、权限与隐私边界 |
+| [examples/demos/](examples/demos/) | 五个真实生产调用演示 |
+| [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) | 贡献、变更记录、漏洞报告 |
+
 ## 真实示例
 
 以下五个演示均为真实生产调用记录（验证时点 2026-12-05，服务版本 `0.1.1916`，取自 `ga_ping` 现读），不是截图、不是编造对话：
