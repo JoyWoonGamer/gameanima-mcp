@@ -23,6 +23,18 @@ Connect your own MCP client (Claude Code, Codex, Cursor, VS Code / Copilot, Herm
 | Methods & sources | Retrieval results include knowledge-base entry paths, public page links, and evidence tiers |
 | Scope & self-check | Answers state applicability conditions and failure boundaries; decisions that still belong to humans are marked |
 
+## How it works
+
+```mermaid
+flowchart LR
+    A["Your MCP client"] --> B["gameanima.com/mcp"]
+    B --> C["20 tools"]
+    C --> D["Dual-pool knowledge retrieval"]
+    D --> E["Sourced answers"]
+```
+
+Authentication is OAuth browser authorization or a personal key (see "Quick start" below). Full tool reference: [docs/tools.md](docs/tools.md) (Chinese); parameter details follow the tool schemas your client actually discovers.
+
 ## Real examples
 
 The three demos below are real production call logs (verified 2026-12-05, service version `0.1.1916`, read from `ga_ping`) — not screenshots, not invented conversations. The demo prompts are original public prompts, labeled as such, and are not presented as real user cases:
