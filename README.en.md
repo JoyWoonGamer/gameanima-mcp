@@ -43,15 +43,13 @@ Authentication is OAuth browser authorization or a personal key (see "Quick star
 
 ## Real examples
 
-The five demos below are real production call logs (verified 2026-12-05, service version `0.1.1916`, read from `ga_ping`) — not screenshots, not invented conversations. The demo prompts are original public prompts, labeled as such, and are not presented as real user cases:
+The five demos below are real production call logs (verified 2026-12-05, service version `0.1.1916`, read from `ga_ping`) — not screenshots, not invented conversations. The demo prompts are original public prompts, labeled as such, and are not presented as real user cases. English write-ups live in `examples/demos/en/`; the Chinese originals (which contain the verbatim tool payloads) are in `examples/demos/`:
 
-1. [Symptom triage: idle-game D2 retention drop](examples/demos/01-symptom-triage.md)
-2. [Numeric recalculation: 560 points in 8 shots vs. a 1000-point target](examples/demos/02-numeric-recalc.md)
-3. [System-rule trade-off: free vs. paid premium currency](examples/demos/03-system-tradeoff.md)
-4. [Source verification: who said it, how solid, where's the quote](examples/demos/04-source-verification.md) — a three-step evidence chain: authors & year, evidence tier, public URL & verbatim excerpt
-5. [Method cards & graph neighbors: how one mechanic pulls out a whole network](examples/demos/05-method-cards-and-graph.md) — five-part method cards plus real knowledge-graph edges (type / strength / provenance)
-
-(The demos are written in Chinese: `examples/demos/`. English write-ups are pending review.)
+1. [Symptom triage: idle-game D2 retention drop](examples/demos/en/01-symptom-triage.md) · [中文](examples/demos/01-symptom-triage.md)
+2. [Numeric recalculation: 560 points in 8 shots vs. a 1000-point target](examples/demos/en/02-numeric-recalc.md) · [中文](examples/demos/02-numeric-recalc.md)
+3. [System-rule trade-off: free vs. paid premium currency](examples/demos/en/03-system-tradeoff.md) · [中文](examples/demos/03-system-tradeoff.md)
+4. [Source verification: who said it, how solid, where's the quote](examples/demos/en/04-source-verification.md) — a three-step evidence chain: authors & year, evidence tier, public URL & verbatim excerpt · [中文](examples/demos/04-source-verification.md)
+5. [Method cards & graph neighbors: how one mechanic pulls out a whole network](examples/demos/en/05-method-cards-and-graph.md) — five-part method cards plus real knowledge-graph edges (type / strength / provenance) · [中文](examples/demos/05-method-cards-and-graph.md)
 
 ## Quick start
 
