@@ -7,6 +7,7 @@
 - 新增工具参考 [docs/tools.md](docs/tools.md)：20 个 `ga_*` 工具按「检索与引用／决策与计算／方案台账／反馈与评价／连接与自检」五类速览；不复制 schema，参数以客户端内实际发现为准。
 - 中英 README 各增「它怎么工作」mermaid 流程图与工具参考入口。
 - 新增演示 4 [来源自验](examples/demos/04-source-verification.md)：真实调用记录（`ga_sources`／`ga_read`／`ga_cite` 三步证据链），演示「谁写的、硬不硬、引文在哪」如何人工复核。
+- 新增演示 5 [方法卡与图谱邻居](examples/demos/05-method-cards-and-graph.md)：真实调用记录（`ga_design` 机制卡五段结构＋`ga_neighbors` 图谱真实连边 8 条），并如实保留信号「未判定」读数。
 
 ## 0.1.1（2026-12-05，版本复验与仓库装潢）
 
