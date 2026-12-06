@@ -37,6 +37,7 @@ Authentication is OAuth browser authorization or a personal key (see "Quick star
 | [docs/knowledge-base.md](docs/knowledge-base.md) | What's in the knowledge base: scale snapshot, modules, evidence tiers, retrieval (Chinese) |
 | [docs/faq.md](docs/faq.md) | FAQ: accounts, access, service boundaries, feedback (Chinese) |
 | [docs/clients/README.md](docs/clients/README.md) | Per-client config examples and verification status |
+| [skills/安装说明.md](skills/安装说明.md) | Expert skill package: download the ZIP and install it into your own client (Chinese) |
 | [docs/security-and-privacy.md](docs/security-and-privacy.md) | Data flow, permissions, privacy boundaries |
 | [examples/demos/](examples/demos/) | Five real production call demos |
 | [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) | Contributing, change log, vulnerability reports |
