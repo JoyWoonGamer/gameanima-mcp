@@ -37,6 +37,7 @@ English: [README.en.md](README.en.md)
 | [docs/knowledge-base.md](docs/knowledge-base.md) | 知识库里有什么：规模快照、模块构成、证据分级、检索原理 |
 | [docs/faq.md](docs/faq.md) | 常见问题：账户与权限、接入与工具、服务边界、反馈 |
 | [docs/clients/README.md](docs/clients/README.md) | 分客户端配置示例与验证状态表 |
+| [skills/安装说明.md](skills/安装说明.md) | 专家技能包：下载 ZIP，装到豆包／Codex／Qoder 等客户端 |
 | [docs/security-and-privacy.md](docs/security-and-privacy.md) | 数据流向、权限与隐私边界 |
 | [examples/demos/](examples/demos/) | 五个真实生产调用演示 |
 | [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) | 贡献、变更记录、漏洞报告 |
