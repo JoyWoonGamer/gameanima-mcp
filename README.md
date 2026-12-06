@@ -23,6 +23,17 @@ English: [README.en.md](README.en.md)
 | 设计方法与来源 | 检索结果带条目路径、公开页面链接与证据等级 |
 | 适用范围与自检 | 每类回答附适用条件与失败边界；仍由人拍板的部分明确标出 |
 
+## 「可验证」具体指什么
+
+「可验证」不是一个形容词，而是一组可观察的行为。下面四条各自对应一个真实调用记录，可逐条核对：
+
+| 行为 | 具体含义 | 在哪核对 |
+|---|---|---|
+| 结论带出处 | 检索结果带条目路径、证据等级（A–E）、公开页面链接与原句摘录；引用清单只收本轮实际用到的条目 | [演示 4](examples/demos/04-source-verification.md) |
+| 数值可复算 | 公式卡带变量表、单位与适用边界；缺关键事实时先列缺口，不硬给数 | [演示 2](examples/demos/02-numeric-recalc.md) |
+| 缺证据实停 | 观测不足时返回缺失清单而不是编造答案；截断与未判定信号如实标注 | [演示 3](examples/demos/03-system-tradeoff.md) · [演示 5](examples/demos/05-method-cards-and-graph.md) |
+| 决定权在人 | 工具给结构、依据与边界；「改什么、选哪个」仍由人拍板，回答会标出哪些仍由人决定 | [演示 1](examples/demos/01-symptom-triage.md) |
+
 ## 它怎么工作
 
 ![它怎么工作：客户端 → gameanima.com/mcp → 20 个工具 → 知识池双检索 → 带出处的回答](assets/how-it-works.svg)

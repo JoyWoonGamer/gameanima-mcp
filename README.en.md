@@ -23,6 +23,17 @@ Connect your own MCP client (Claude Code, Codex, Cursor, VS Code / Copilot, Herm
 | Methods & sources | Retrieval results include knowledge-base entry paths, public page links, and evidence tiers |
 | Scope & self-check | Answers state applicability conditions and failure boundaries; decisions that still belong to humans are marked |
 
+## What "verifiable" means in practice
+
+"Verifiable" is not an adjective but a set of observable behaviors. Each row below maps to a real production call log, so you can check every claim yourself:
+
+| Behavior | What it means | Where to verify |
+|---|---|---|
+| Conclusions carry sources | Retrieval returns entry paths, evidence tiers (A–E), public page links and verbatim excerpts; citation lists collect only entries actually used this round | [Demo 4](examples/demos/en/04-source-verification.md) |
+| Numbers can be recomputed | Formula cards come with variable tables, units and applicability boundaries; when key facts are missing, the tool lists the gaps instead of producing a number | [Demo 2](examples/demos/en/02-numeric-recalc.md) |
+| It stops when evidence is missing | Insufficient observations yield a missing-facts list rather than an invented answer; truncation and undetermined signals are labeled as-is | [Demo 3](examples/demos/en/03-system-tradeoff.md) · [Demo 5](examples/demos/en/05-method-cards-and-graph.md) |
+| Decisions stay with humans | The tool provides structure, evidence and boundaries; "what to change, which option to pick" remains a human decision, and answers mark what is still up to humans | [Demo 1](examples/demos/en/01-symptom-triage.md) |
+
 ## How it works
 
 ![How it works: your MCP client → gameanima.com/mcp → 20 tools → dual-pool retrieval → sourced answers](assets/how-it-works.svg)
