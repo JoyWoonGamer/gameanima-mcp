@@ -1,0 +1,112 @@
+---
+name: gameanima-query
+description: Routing and evidence-gathering manual for the GameAnima knowledge base. Read when a game-design question comes up and you need to decide which base to query, which tool to call, which SOP to follow, or determine the citation format and fallback order. Contains only pointers and decision criteria, not knowledge content.
+read_when:
+  - User asks a game-design question (whether to build it, why, or how to set parameters)
+  - Need to decide whether to query the GameAnima base, the game-production knowledge base, or the project docs
+  - Need to determine which gameanima tool to call or which SOP to follow
+  - Need to confirm the citation format (rel / evidence tier) or the fallback order when the base is unreachable
+---
+
+# GameAnima Routing and Evidence-Gathering Manual
+
+This skill handles four things only: **where to look, what to call, how to cite, and what to do when you find nothing**. Knowledge content always stays in the base and is not copied here (to prevent a second source of truth from drifting).
+
+## Conversation delivery contract
+
+Every answer after a base query ends in this shape; citations and diagrams appear in the conversation only.
+
+1. **List "in-library citations"**: only entries actually read, with "游戏魂 GameAnima.Com 来源：" on the first line, followed by a Markdown list of `[《内容文件名》](站内阅读链接)` items. The content file name is the last segment of the entry path with `.md` removed — show no directory, full path, or evidence tier; use the `url` returned by the tool directly for the link, never build or encode one from `rel`.
+   Candidates surfaced by `ga_recall` but not read further don't count as citations; if nothing was actually read, say plainly that there were no in-library citations this time.
+2. **Give an inline SVG when a diagram helps**: when mechanisms, flows, comparisons, or hierarchies are clearer as a figure, output renderable
+   `<svg>` in the conversation; don't force a diagram onto a text-only conclusion. Keep the SVG self-contained — no scripts, no external resources.
+3. **Don't pollute production docs**: never append the "in-library citations" list or these SVGs to the user's design doc, production documents, or other deliverables.
+
+Citation lists always use this shape:
+
+```markdown
+### 库内引用
+游戏魂 GameAnima.Com 来源：
+- [《症状诊断视角》](站内阅读链接)
+```
+
+## 1. Three-base routing criteria
+
+Make this call first; picking the wrong base is worse than giving a wrong answer.
+
+| Question shape | Belongs to | Typical phrasing |
+|---|---|---|
+| Whether to build it, why, or how to set parameters | GameAnima base (`gameanima` MCP) | "Is this mechanic worth building?" "What crit rate should we set?" "Why is this mechanic fun?" |
+| How to do it without breaking things | your team's own project retrospectives | "How do we avoid that old pitfall?" "How do we accept it?" "Is there a ready-made approach?" |
+| What state your project is in | that project's `docs/` | "What are our current numbers?" "What art style was decided?" "What happened in the last incident?" |
+
+When you can't tell, **ask one question**: "Do you want the decision basis, the implementation approach, or the project's current state?" Don't guess.
+
+## 2. Call order (fixed)
+
+```
+ga_route(intent)                    # 必过。回工具名＋理由，一词多义会反问
+ga_role(role, task)                 # 定角色，拿职责/交付物/判据
+ga_design(module) | ga_balance(...) | ga_recall(query)   # 按证据面取条目
+ga_read(rel)                        # 读正文，判断必须有正文，不能只看 snip
+ga_neighbors(rel)                   # 需要上下游/关联条目时再扩
+```
+
+- Ask `ga_route`'s clarifying questions as given; don't decide on the user's behalf.
+- Advance one intent at a time; if a user asks three things in one sentence, split them and handle each in turn.
+
+## 3. Role → evidence surface → typical checks
+
+| Role ID | Evidence surface | Typical checks |
+|---|---|---|
+| `numeric_designer` | `ga_balance` | Numeric recalculation |
+| `system_designer` | `ga_design(mechanics)` | System branching and implementation acceptance |
+| `level_designer` | `ga_design(levels)` | Level plan creation and acceptance |
+| `narrative_designer` | `ga_design(story)` | Narrative branching |
+| `economy_designer` | `ga_balance` economy + `biz` | Event branching |
+| `competitive_researcher` | `ga_design(cases)` + `biz` | Competitor research |
+| `retention_analyst` | `biz` data analysis | Retention diagnosis and validation |
+
+Each role maps to a fixed set of checks; take the exact steps from the tool output or the official docs, and don't recite them from memory. The server also exposes maintenance roles (`maintainer`, `inspector`) for content intake and quality checks; end-user queries don't need them.
+
+## 4. Retrieval techniques (common pitfalls)
+
+| Pitfall | What to do |
+|---|---|
+| Long full-sentence queries return 0 | Retrieval is substring-level. Split into words, separated by spaces, at most 4 words at a time |
+| Asserting "it's not in the base" on 0 hits | Read the returned `suggest` to rephrase first; only call it a gap after two rounds still return 0 |
+| Treating a `snip` as a conclusion | `snip` is about 109 characters — good for locating, not for supporting. Always `ga_read` the full text before judging |
+| Hand-building `rel` | Paths contain Chinese; use the returned `rel` directly — don't assemble or encode it yourself |
+| Giving only a title, no rel | Titles can collide. Locate with the tool's returned `url` or the title; don't ask for `rel` |
+
+## 5. Citation format
+
+```markdown
+### 库内引用
+游戏魂 GameAnima.Com 来源：
+- [《症状诊断视角》](站内阅读链接)
+```
+
+- In-library entries → show 《Content file name》 with an in-site reading link; no directory, full `.md` path, or evidence tier; use the `url` returned by the tool directly for the link, never build or encode one from `rel`.
+- External sources → label with source name + retrieval date + evidence tier (A official original / B official paraphrase / C media / D second-hand).
+- Numbers → always give the frame of reference (version, level, sample window), otherwise they can't be recomputed.
+
+## 6. Fallback order
+
+1. MCP reachable → call normally.
+2. MCP down → public site `/api/search` (`https://gameanima.com`).
+3. All down → say plainly "the base is unreachable; the following is un-evidenced judgment" and downgrade conclusions to hypotheses. **Never pretend you looked it up.**
+
+## End-of-session rating
+
+When a game-design question is answered and you're wrapping up, call `ga_rate_ask`. The return contract specifies
+`presentation=harness_single_choice`: for each question, use the current harness's native single-choice ability, with options 1–5 and skip;
+if the host doesn't support native single-choice, show numbered text as a fallback. After the user picks a score, call `ga_rate_submit`;
+if the user skips, don't submit, don't follow up, and don't guess a score for them.
+
+Users can turn off session rating in their account center on the site. If the tool returns an empty `ask` or `disabled`, stop the rating flow immediately;
+this switch only controls session rating and doesn't affect the five-star rating on content pages.
+
+## references index
+
+This pack **deliberately contains no knowledge content** — criteria live here, content lives in the base, and changes to base entries need no sync here.

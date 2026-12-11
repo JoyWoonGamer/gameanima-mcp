@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="190" viewBox="0 0 1180 190" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <!-- node 1 -->
+  <rect x="30" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="130" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">你的 MCP 客户端</text>
+  <text x="130" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">Claude Code · Cursor · Hermes 等</text>
+  <line x1="232" y1="94" x2="256" y2="94" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- node 2 -->
+  <rect x="260" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#0969da" stroke-width="1.5"/>
+  <text x="360" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">gameanima.com/mcp</text>
+  <text x="360" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">OAuth 授权或个人密钥</text>
+  <line x1="462" y1="94" x2="486" y2="94" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- node 3 -->
+  <rect x="490" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="590" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">MCP 工具集</text>
+  <text x="590" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">检索 · 决策 · 复算 · 溯源 · 反馈</text>
+  <line x1="692" y1="94" x2="716" y2="94" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- node 4 -->
+  <rect x="720" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="820" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">知识池双检索</text>
+  <text x="820" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">向量 ＋ n-gram 双通道</text>
+  <line x1="922" y1="94" x2="946" y2="94" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- node 5 -->
+  <rect x="950" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="1050" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">带出处的回答</text>
+  <text x="1050" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">证据等级 · 公开链接 · 原文</text>
+</svg>

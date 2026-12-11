@@ -1,0 +1,14 @@
+# 凭据与敏感文件永不入库
+*.key
+*.token
+*.pem
+.env
+.env.*
+credentials/
+*mcp-key*
+*api-key*
+
+# 系统与编辑器残留
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="190" viewBox="0 0 1180 190" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <!-- node 1 -->
+  <rect x="30" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="130" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Your MCP client</text>
+  <text x="130" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">Claude Code · Cursor · Hermes</text>
+  <line x1="232" y1="94" x2="256" y2="94" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- node 2 -->
+  <rect x="260" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#0969da" stroke-width="1.5"/>
+  <text x="360" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">gameanima.com/mcp</text>
+  <text x="360" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">OAuth or personal key</text>
+  <line x1="462" y1="94" x2="486" y2="94" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- node 3 -->
+  <rect x="490" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="590" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">MCP toolset</text>
+  <text x="590" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">Retrieve · Decide · Recalc · Trace</text>
+  <line x1="692" y1="94" x2="716" y2="94" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- node 4 -->
+  <rect x="720" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="820" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Dual-pool retrieval</text>
+  <text x="820" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">Vector + n-gram</text>
+  <line x1="922" y1="94" x2="946" y2="94" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- node 5 -->
+  <rect x="950" y="50" width="200" height="88" rx="10" fill="#f6f8fa" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="1050" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Sourced answers</text>
+  <text x="1050" y="112" text-anchor="middle" font-size="11.5" fill="#656d76">Evidence grade · Public link</text>
+</svg>
