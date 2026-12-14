@@ -22,6 +22,15 @@ Every answer after a base query ends in this shape; citations and diagrams appea
    `<svg>` in the conversation; don't force a diagram onto a text-only conclusion. Keep the SVG self-contained — no scripts, no external resources.
 3. **Don't pollute production docs**: never append the "in-library citations" list or these SVGs to the user's design doc, production documents, or other deliverables.
 
+## Before you start: local project profile (first time working in a repo)
+
+Check whether the repo root has a `.gameanima/` directory. If not, call `ga_plan_setup` once and write the templates from `local_profile.files` into `<repo>/.gameanima/` under their original names: `.gitignore` with a single `*` line, and the `digest` section of `profile.md` filled with this project's actual conclusions.
+
+- The templates live on the server only; this package keeps no second copy — a copy will drift.
+- Never overwrite existing files; fill in missing fields only. Content the user edited by hand must not be rewritten.
+- If templates can't be fetched (offline, or the tool isn't open to your account): skip it, don't error, don't block the session, try again next time.
+- Nothing is uploaded. Afterwards, pass the `digest` section as `profile_digest` (≤500 characters) when calling `ga_decide`; omitting it doesn't change the conclusions.
+
 Citation lists always use this shape:
 
 ```markdown
@@ -64,6 +73,7 @@ ga_neighbors(rel)                   # 需要上下游/关联条目时再扩
 | `level_designer` | `ga_design(levels)` | Level plan creation and acceptance |
 | `narrative_designer` | `ga_design(story)` | Narrative branching |
 | `economy_designer` | `ga_balance` economy + `biz` | Event branching |
+| `monetization_designer` | `biz` monetization + `ga_balance` economy | Monetization plan |
 | `competitive_researcher` | `ga_design(cases)` + `biz` | Competitor research |
 | `retention_analyst` | `biz` data analysis | Retention diagnosis and validation |
 
@@ -73,8 +83,8 @@ Each role maps to a fixed set of checks; take the exact steps from the tool outp
 
 | Pitfall | What to do |
 |---|---|
-| Long full-sentence queries return 0 | Retrieval is substring-level. Split into words, separated by spaces, at most 4 words at a time |
-| Asserting "it's not in the base" on 0 hits | Read the returned `suggest` to rephrase first; only call it a gap after two rounds still return 0 |
+| Splitting the sentence into words before asking | Ask the whole sentence: `ga_recall` is semantic recall plus name matching; splitting loses meaning |
+| Asserting "it's not in the base" on 0 hits | There is no `suggest` field to read; rephrase once and ask again — only a second 0 means a real gap |
 | Treating a `snip` as a conclusion | `snip` is about 109 characters — good for locating, not for supporting. Always `ga_read` the full text before judging |
 | Hand-building `rel` | Paths contain Chinese; use the returned `rel` directly — don't assemble or encode it yourself |
 | Giving only a title, no rel | Titles can collide. Locate with the tool's returned `url` or the title; don't ask for `rel` |

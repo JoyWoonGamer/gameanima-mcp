@@ -22,6 +22,15 @@ read_when:
    `<svg>`；純文字結論不強行配圖。SVG 自包含，不寫指令碼、不引外部資源。
 3. **不汙染生產文檔**：不得把「庫內引用」清單或這些 SVG 追加進使用者的企劃案、生產文檔或其他交付檔案。
 
+## 開工前置：本地畫像（第一次在一個倉裡幹活時）
+
+先看倉根有沒有 `.gameanima/`。沒有就調一次 `ga_plan_setup`，把返回的 `local_profile.files` 裡的範本按原名寫進 `<repo>/.gameanima/`：`.gitignore` 內容一行 `*`，`profile.md` 的 `digest` 段填本專案的實際結論。
+
+- 範本只在服務端，本包不抄第二份——抄一份必漂移。
+- 已存在的檔案不覆蓋，只補缺的欄位；使用者手改過的內容不得重寫。
+- 取不到範本（離線／這把工具沒對你的帳號開放）：跳過，不報錯、不卡工作階段，下次再試。
+- 建完不上傳任何內容；此後調 `ga_decide` 帶 `profile_digest`（≤500 字），不帶不影響結論。
+
 引用清單統一用這個形狀：
 
 ```markdown
@@ -64,6 +73,7 @@ ga_neighbors(rel)                   # 需要上下游/关联条目时再扩
 | `level_designer` | `ga_design(levels)` | 關卡方案製作與驗收 |
 | `narrative_designer` | `ga_design(story)` | 劇情分叉 |
 | `economy_designer` | `ga_balance` 經濟 ＋ `biz` | 活動分叉 |
+| `monetization_designer` | `biz` 商業化 ＋ `ga_balance` 經濟 | 商業化方案 |
 | `competitive_researcher` | `ga_design(cases)` ＋ `biz` | 競品調研 |
 | `retention_analyst` | `biz` 資料分析 | 留存診斷與驗證 |
 
@@ -73,8 +83,8 @@ ga_neighbors(rel)                   # 需要上下游/关联条目时再扩
 
 | 坑 | 做法 |
 |---|---|
-| 整句長問句返 0 | 檢索是子串級。拆成詞，空格分隔，一次最多 4 個詞 |
-| 命中 0 就斷言"庫裡沒有" | 先讀返回的 `suggest` 換詞，換兩輪仍 0 才算缺口 |
+| 把整句拆成詞才敢問 | 整句直接問：`ga_recall` 是語意召回＋名稱匹配，拆詞反而丟語意 |
+| 命中 0 就斷言"庫裡沒有" | 返回裡沒有 `suggest` 可讀；換個說法再問一輪，仍為 0 才算缺口 |
 | 拿 `snip` 片段當結論 | `snip` 約 109 字，只能定位不能支撐。判斷前必須 `ga_read` 正文 |
 | `rel` 手拼 | 路徑含中文，直接用返回的 `rel`，別自己拼、別自己編碼 |
 | 只給標題不給 rel | 標題會重名。用工具返回的 `url` 或標題定位，不要求 `rel` |
