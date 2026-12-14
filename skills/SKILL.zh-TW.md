@@ -1,6 +1,6 @@
 ---
 name: gameanima-query
-description: 游戏魂庫的路由與取證手冊。收到遊戲設計類問題、需要判斷該查哪個庫、調哪把工具、走哪套 SOP，或需要確定引用格式與降級順序時讀取。只放指標與判據，不放知識正文。
+description: 游戏魂庫的路由與取證手冊，本包唯一的判據源——三庫分流表、工具調用順序、問什麼→哪個角色、引用格式、降級順序都只在這裡。收到遊戲設計問題時開工第一條讀它；要確定查哪個庫、調哪把工具、走哪套 SOP、怎麼引用、查不到怎麼辦時也讀它。只放指針與判據，不放知識正文。
 read_when:
   - 使用者提出遊戲設計問題（要不要做、為什麼、參數怎麼定）
   - 需要判斷該查游戏魂庫、遊戲製作知識庫還是專案 docs
@@ -11,6 +11,8 @@ read_when:
 # 游戏魂路由與取證手冊
 
 本 skill 只解決四件事：**去哪查、調什麼、怎麼引、查不到怎麼辦**。知識正文一律在庫裡，不在此處複製（防第二份真源漂移）。
+
+**本手冊是唯一教科書。**判據表、調用順序、引用格式、角色對映只在這裡；宿主主會話與專家包骨架都讀這一份，一律不複製第二份。改判據只改這裡。
 
 ## 對話交付合同
 
@@ -61,21 +63,24 @@ ga_read(rel)                        # 读正文，判断必须有正文，不能
 ga_neighbors(rel)                   # 需要上下游/关联条目时再扩
 ```
 
+- **每次調用自報身分**：調任何 `ga_*` 工具時，在請求的 `_meta` 裡帶 `{"gaHostVersion": "gameanima-query-1.0.0"}`——服務端靠它按包與版本統計觸發量；忘帶不影響調用，但別自己編一個別的值。
 - `ga_route` 的澄清問題要照問，不要替使用者拍板。
 - 一次只推進一個意圖；使用者一句話裡問了三件事，先拆再逐條。
 
-## 三、角色 → 證據面 → 典型檢查
+## 三、問什麼 → 角色 → 證據面 → 典型檢查
 
-| 角色 ID | 證據面 | 典型檢查 |
-|---|---|---|
-| `numeric_designer` | `ga_balance` | 數值復算核驗 |
-| `system_designer` | `ga_design(mechanics)` | 系統分叉與實裝驗收 |
-| `level_designer` | `ga_design(levels)` | 關卡方案製作與驗收 |
-| `narrative_designer` | `ga_design(story)` | 劇情分叉 |
-| `economy_designer` | `ga_balance` 經濟 ＋ `biz` | 活動分叉 |
-| `monetization_designer` | `biz` 商業化 ＋ `ga_balance` 經濟 | 商業化方案 |
-| `competitive_researcher` | `ga_design(cases)` ＋ `biz` | 競品調研 |
-| `retention_analyst` | `biz` 資料分析 | 留存診斷與驗證 |
+`ga_role` 要角色 ID，按第一列把問題落到一行。一個請求只選一個主角色，跨域時說明主次。
+
+| 使用者在問 | 角色 ID | 證據面 | 典型檢查 |
+|---|---|---|---|
+| 屬性、公式、TTK、成長曲線、保底機率 | `numeric_designer` | `ga_balance` | 數值復算核驗 |
+| 系統結構、核心循環、權限、功能驗收 | `system_designer` | `ga_design(mechanics)` | 系統分叉與實裝驗收 |
+| 關卡節奏、空間佈局、Boss、走查 | `level_designer` | `ga_design(levels)` | 關卡方案製作與驗收 |
+| 劇情結構、分支、敘事手法 | `narrative_designer` | `ga_design(story)` | 劇情分叉 |
+| 貨幣、產銷迴路、通脹、獎勵等價 | `economy_designer` | `ga_balance` 經濟 | 復算紀律 |
+| 付費、定價、活動商業化、淨投放/淨回收 | `monetization_designer` | `biz` 商業化 ＋ `ga_balance` 經濟 | 商業化方案與活動分叉 |
+| 競品怎麼打、可比樣本、證據分級 | `competitive_researcher` | `ga_design(cases)` ＋ `biz` | 競品調研 |
+| 留存掉了、漏斗、同期群、最早異常 | `retention_analyst` | `biz` 資料分析 | 留存診斷與驗證 |
 
 每個角色對應一套固定檢查步驟；具體步驟以工具回傳或官方文檔為準，不要憑記憶複述。服務端另有庫維護類角色（`maintainer`、`inspector`），用於內容入庫與品質巡檢，終端查詢用不到。
 

@@ -1,6 +1,6 @@
 ---
 name: gameanima-query
-description: Routing and evidence-gathering manual for the GameAnima knowledge base. Read when a game-design question comes up and you need to decide which base to query, which tool to call, which SOP to follow, or determine the citation format and fallback order. Contains only pointers and decision criteria, not knowledge content.
+description: Routing and evidence-gathering manual for the GameAnima knowledge base, and this package's sole source of decision criteria — the three-base routing table, tool-call order, question-to-role mapping, citation format, and fallback order all live here only. Read it first when a game-design question comes up; also read it to decide which base to query, which tool to call, which SOP to follow, how to cite, or what to do when the base is unreachable. Contains only pointers and decision criteria, not knowledge content.
 read_when:
   - User asks a game-design question (whether to build it, why, or how to set parameters)
   - Need to decide whether to query the GameAnima base, the game-production knowledge base, or the project docs
@@ -11,6 +11,8 @@ read_when:
 # GameAnima Routing and Evidence-Gathering Manual
 
 This skill handles four things only: **where to look, what to call, how to cite, and what to do when you find nothing**. Knowledge content always stays in the base and is not copied here (to prevent a second source of truth from drifting).
+
+**This manual is the single textbook.** The decision tables, call order, citation format, and role mapping live here only; host main sessions and expert-package skeletons all read this one copy and never duplicate it. To change a criterion, change it here only.
 
 ## Conversation delivery contract
 
@@ -61,21 +63,24 @@ ga_read(rel)                        # 读正文，判断必须有正文，不能
 ga_neighbors(rel)                   # 需要上下游/关联条目时再扩
 ```
 
+- **Self-report identity on every call**: when calling any `ga_*` tool, include `{"gaHostVersion": "gameanima-query-1.0.0"}` in the request's `_meta` — the server uses it to count usage by package and version; forgetting it doesn't break the call, but don't invent a different value.
 - Ask `ga_route`'s clarifying questions as given; don't decide on the user's behalf.
 - Advance one intent at a time; if a user asks three things in one sentence, split them and handle each in turn.
 
-## 3. Role → evidence surface → typical checks
+## 3. What you're asking → role → evidence surface → typical checks
 
-| Role ID | Evidence surface | Typical checks |
-|---|---|---|
-| `numeric_designer` | `ga_balance` | Numeric recalculation |
-| `system_designer` | `ga_design(mechanics)` | System branching and implementation acceptance |
-| `level_designer` | `ga_design(levels)` | Level plan creation and acceptance |
-| `narrative_designer` | `ga_design(story)` | Narrative branching |
-| `economy_designer` | `ga_balance` economy + `biz` | Event branching |
-| `monetization_designer` | `biz` monetization + `ga_balance` economy | Monetization plan |
-| `competitive_researcher` | `ga_design(cases)` + `biz` | Competitor research |
-| `retention_analyst` | `biz` data analysis | Retention diagnosis and validation |
+`ga_role` takes a role ID — map your question to one row via the first column. Pick one primary role per request; when it spans domains, say which is primary.
+
+| What the user asks | Role ID | Evidence surface | Typical checks |
+|---|---|---|---|
+| Attributes, formulas, TTK, growth curves, pity rates | `numeric_designer` | `ga_balance` | Numeric recalculation |
+| System structure, core loop, permissions, feature acceptance | `system_designer` | `ga_design(mechanics)` | System branching and implementation acceptance |
+| Level pacing, spatial layout, bosses, walkthroughs | `level_designer` | `ga_design(levels)` | Level plan creation and acceptance |
+| Story structure, branches, narrative techniques | `narrative_designer` | `ga_design(story)` | Narrative branching |
+| Currency, production-consumption loops, inflation, reward equivalence | `economy_designer` | `ga_balance` economy | Recalculation discipline |
+| Payments, pricing, event monetization, net injection/recovery | `monetization_designer` | `biz` monetization + `ga_balance` economy | Monetization plan and event branching |
+| How competitors fight, comparable samples, evidence tiers | `competitive_researcher` | `ga_design(cases)` + `biz` | Competitor research |
+| Retention dropped, funnels, cohorts, earliest anomalies | `retention_analyst` | `biz` data analysis | Retention diagnosis and validation |
 
 Each role maps to a fixed set of checks; take the exact steps from the tool output or the official docs, and don't recite them from memory. The server also exposes maintenance roles (`maintainer`, `inspector`) for content intake and quality checks; end-user queries don't need them.
 
