@@ -95,7 +95,14 @@ MCP（Model Context Protocol）是讓 AI 用戶端標準化接入外部工具與
 
 ## 快速接入
 
-官方接入文檔（與官網首頁「接入 MCP」按鈕同一入口）：[gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)
+### 30 秒一句話接入（不用手改 JSON）
+
+直接把下面這句話發給你的 AI 用戶端（Claude Code / Cursor / Windsurf / Codex / Qoder 等），讓它引導你登入取得金鑰並自動寫好設定：
+
+> 幫我接入遊戲魂 MCP（`https://gameanima.com/mcp`），引導我登入取得金鑰，依你的用戶端格式寫入設定，並驗證連線。
+
+- **12 類高頻場景提示詞與工具對照**（寫新遊戲草案 / 查數值平衡 / 寫系統方案 / 寫對白台詞等）：[gameanima.com/public/usage.html](https://gameanima.com/public/usage.html)
+- **官方接入文檔**（與官網首頁「接入 MCP」按鈕同一入口）：[gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)
 
 > [!NOTE]
 > 前提：擁有游戏魂賬戶，並確認賬戶具有 MCP 訪問權限（不承諾任一註冊賬戶立刻可用）。
@@ -132,6 +139,7 @@ opencode mcp add gameanima --url https://gameanima.com/mcp --header "Authorizati
 
 ## 回饋與安全
 
+- 如果這套接入套件與設計決策層對你的遊戲企劃或 AI 工作流有幫助，歡迎在右上角點一顆 **Star** ⭐️ 支持持續更新。
 - 接入問題、內容來源問題、能力建議：走本倉庫 Issues（倉庫公開後啟用；**不要**附密鑰、賬戶郵件、內部路徑、資料庫內容或完整會話）。
 - 漏洞報告：見 [SECURITY.md](SECURITY.zh-TW.md)。不通過公開 issue 收漏洞。
 

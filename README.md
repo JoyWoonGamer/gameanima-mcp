@@ -93,7 +93,14 @@ The five demos below are real production call logs (re-verified 2026-12-10) — 
 
 ## Quick start
 
-Official access docs (same entry as the "Connect MCP" button on gameanima.com): [gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)
+### 30-second one-line setup (no manual JSON)
+
+Send this single sentence to your AI client (Claude Code, Cursor, Windsurf, Codex, Qoder, etc.) and let it guide you through signing in for an API key and writing the config:
+
+> Connect me to the GameAnima MCP (`https://gameanima.com/mcp`), guide me to sign in for an API key, write the config for your client, and verify the connection.
+
+- **12 scenario prompts & tool mapping** (draft a new game, diagnose balance, design a system, write dialogue, etc.): [gameanima.com/public/usage.html](https://gameanima.com/public/usage.html)
+- **Official access docs** (same entry as the "Connect MCP" button on gameanima.com): [gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)
 
 Prerequisite: a GameAnima account with MCP access permission (not every registered account has access immediately).
 
@@ -129,6 +136,7 @@ opencode mcp add gameanima --url https://gameanima.com/mcp --header "Authorizati
 
 ## Feedback & security
 
+- If this MCP access kit helps your game design or AI workflow, feel free to leave a **Star** ⭐️ in the top right to support ongoing updates.
 - Access problems, sourcing questions, or capability suggestions: open an Issue in this repository (enabled once the repo is public; **do not** attach keys, account emails, internal paths, database content, or full sessions).
 - Vulnerability reports: see [SECURITY.md](SECURITY.md). Not collected via public issues.
 
