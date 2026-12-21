@@ -13,6 +13,7 @@ Where to start: if you're unsure which tool to use, call `ga_route` first — it
 | `ga_neighbors` | Finds neighboring entries in the knowledge graph by entry path, with hop count and filters; useful for follow-the-thread expansion |
 | `ga_sources` | Verifies external sources, authors, years, and evidence grades; returns a source index |
 | `ga_cite` | Collects the entries actually used this turn into a citation list for manual review |
+| `ga_corpus` | Dialogue corpus reference (VIP only): filter by scene, mood, genre, or speaker Character Trope; Tropes are AI multi-model votes and have not been reviewed; use only as a style reference, never copy the source text |
 
 ## Decisions and calculation
 
@@ -23,6 +24,8 @@ Where to start: if you're unsure which tool to use, call `ga_route` first — it
 | `ga_balance` | Recalculates game formulas and parameters (damage, economy, scoring, etc.); reproducible numbers with a variable table and applicability bounds |
 | `ga_design` | Finds design methods by topic: mechanics, levels, narrative, loops, retention, monetization, and more |
 | `ga_role` | Gives the duties, deliverables, and required evidence for game-team roles, for dividing work and checking acceptance |
+| `ga_sop` | Project SOP step tables: without id, lists 20 SOP step tables by number and name; with id (e.g. 12), returns that full step table — for setting a project's stage gates and module checklist |
+| `ga_producer` | Producer decision library (VIP only): get reviewed method cards by question, design area, or producer — how a given producer made trade-offs and retrospectives under specific project constraints; for public generic methods use `ga_design` |
 
 ## Design decisions (check first, then build)
 

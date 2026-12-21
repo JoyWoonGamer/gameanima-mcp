@@ -8,7 +8,7 @@
 
 ## Actual calls and returns (verbatim excerpts)
 
-**Step 1 `ga_sources`** (external-source lookup, query = `心流 难度曲线 设计` / "flow difficulty-curve design") — returns a **source index**, not full texts: 1709 sources matched in the library, top 5 shown:
+**Step 1 `ga_sources`** (external-source lookup, query = `心流 难度曲线 设计` / "flow difficulty-curve design") — returns a **source index**, not full texts: 2045 sources matched in the library, top 5 shown:
 
 | Source (stored title + gloss) | Authors | Year | Venue | Evidence tier |
 |---|---|---|---|---|
