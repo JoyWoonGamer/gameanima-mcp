@@ -67,15 +67,15 @@
   <text x="326" y="396" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Decision Flow</text>
   <text x="326" y="420" font-size="11" fill="#6B7280" text-anchor="middle">Synthesize Plan</text>
   <rect x="393" y="374" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
-  <text x="450" y="396" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Sources & Roles</text>
+  <text x="450" y="396" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Sources &amp; Roles</text>
   <text x="450" y="420" font-size="11" fill="#6B7280" text-anchor="middle">Sources · SOP</text>
   <text x="450" y="436" font-size="11" fill="#6B7280" text-anchor="middle">Roles · Citations</text>
   <rect x="268" y="454" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
-  <text x="326" y="476" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Plans & Impl</text>
+  <text x="326" y="476" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Plans &amp; Impl</text>
   <text x="326" y="500" font-size="11" fill="#6B7280" text-anchor="middle">Check · Report</text>
   <text x="326" y="516" font-size="11" fill="#6B7280" text-anchor="middle">Setup Check</text>
   <rect x="393" y="454" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
-  <text x="450" y="476" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Rating & Feedback</text>
+  <text x="450" y="476" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Rating &amp; Feedback</text>
   <text x="450" y="500" font-size="11" fill="#6B7280" text-anchor="middle">Rate · Feedback</text>
   <text x="450" y="516" font-size="11" fill="#6B7280" text-anchor="middle">Report / Confirm / Share</text>
   <rect x="268" y="534" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
@@ -83,7 +83,7 @@
   <text x="326" y="580" font-size="11" fill="#6B7280" text-anchor="middle">Obsidian · Route</text>
   <rect x="393" y="534" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
   <text x="450" y="556" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Health Check</text>
-  <text x="450" y="580" font-size="11" fill="#6B7280" text-anchor="middle">Ping & Status</text>
+  <text x="450" y="580" font-size="11" fill="#6B7280" text-anchor="middle">Ping &amp; Status</text>
 
   <rect x="540" y="282" width="184" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
   <rect x="552" y="294" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
@@ -127,7 +127,7 @@
   <text x="30" y="672" font-size="18" font-weight="bold" fill="#0E7490">Index Layer</text>
 
   <rect x="30" y="688" width="1180" height="88" rx="12" fill="#ECFEFF" stroke="#06B6D4" stroke-width="1.5"/>
-  <text x="620" y="722" font-size="26" font-weight="bold" fill="#111827" text-anchor="middle">Global Index & 4-Axis Positioning</text>
+  <text x="620" y="722" font-size="26" font-weight="bold" fill="#111827" text-anchor="middle">Global Index &amp; 4-Axis Positioning</text>
   <text x="620" y="752" font-size="17" fill="#4B5563" text-anchor="middle">Jump by topic and follow linked entries</text>
 
   <line x1="620" y1="826" x2="620" y2="798" stroke="#9CA3AF" stroke-width="2"/>
@@ -137,7 +137,7 @@
 
   <rect x="30" y="828" width="575" height="116" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
   <text x="317" y="874" font-size="23" font-weight="bold" fill="#111827" text-anchor="middle">Design Library</text>
-  <text x="317" y="906" font-size="17" fill="#4B5563" text-anchor="middle">Methods, formulas, cases & trade-offs (8 categories)</text>
+  <text x="317" y="906" font-size="17" fill="#4B5563" text-anchor="middle">Methods, formulas, cases &amp; trade-offs (8 categories)</text>
 
   <rect x="635" y="828" width="575" height="116" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
   <text x="922" y="874" font-size="23" font-weight="bold" fill="#111827" text-anchor="middle">Narrative Corpus</text>
@@ -150,15 +150,15 @@
   <rect x="46" y="980" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
   <text x="178" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Game Design</text>
   <rect x="323" y="980" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
-  <text x="455" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Dev & Production</text>
+  <text x="455" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Dev &amp; Production</text>
   <rect x="46" y="1028" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
-  <text x="178" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">QA & Testing</text>
+  <text x="178" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">QA &amp; Testing</text>
   <rect x="323" y="1028" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
-  <text x="455" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Publishing & Growth</text>
+  <text x="455" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Publishing &amp; Growth</text>
   <rect x="46" y="1076" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
-  <text x="178" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">LiveOps & Monetization</text>
+  <text x="178" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">LiveOps &amp; Monetization</text>
   <rect x="323" y="1076" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
-  <text x="455" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Market & Research</text>
+  <text x="455" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Market &amp; Research</text>
   <rect x="46" y="1124" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
   <text x="178" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Meta Layer</text>
   <rect x="323" y="1124" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
