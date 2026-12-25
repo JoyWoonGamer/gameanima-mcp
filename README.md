@@ -68,30 +68,7 @@ Connect your own MCP client (Claude Code, Codex, Cursor, VS Code / Copilot, Herm
 
 ### Capability architecture
 
-```mermaid
-flowchart TB
-  subgraph F["Frontend Layer · Access & Decision Channels"]
-    direction LR
-    F1["Web & 3D Brain<br/>Browse · Graph · Public Docs"]
-    F2["MCP Service<br/>24 tools (Recall / Balance / Plans)"]
-    F3["Skill Injection<br/>gameanima-query playbook"]
-    F4["Expert Pack<br/>3 iron rules · live query only"]
-    F5["Local Profile<br/>.gameanima/ (stays local)"]
-    F4 -->|direct call| F2
-    F4 -->|read/write| F5
-    F4 -.->|rule pointer| F3
-    F3 -.->|tool order| F2
-  end
-  subgraph I["Index Layer · Navigation & Links"]
-    IDX["Global Index & 4-Axis Positioning (category / theme / style / type)"]
-  end
-  subgraph K["Knowledge Layer · Controlled Assets"]
-    direction LR
-    K1["Design Library<br/>8 categories: methods, formulas, cases"]
-    K2["Narrative Corpus<br/>Dialogue across 11 genres"]
-  end
-  K --> I --> F
-```
+![GameAnima capability architecture: Frontend Layer (5 modules) → Index Layer → Knowledge Layer](assets/architecture.en.svg)
 
 Authentication prefers OAuth browser authorization (`PKCE`, `mcp:access`), with personal keys as fallback for clients without OAuth (see "Quick start" below). Full tool reference: [docs/en/tools.md](docs/en/tools.md); parameter details follow the tool schemas your client actually discovers.
 

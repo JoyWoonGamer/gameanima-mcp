@@ -9,5 +9,8 @@
 | `how-it-works.svg` | 接入链路：客户端 → 端点 → 工具集 → 检索 → 带出处的回答 | 简中 README「它怎么工作」 |
 | `how-it-works.en.svg` | 同上，英文文案 | 英文 README |
 | `how-it-works.zh-TW.svg` | 同上，繁中文案（术语按台湾用语） | 繁中 README |
+| `architecture.svg` | 三层能力架构图（前端层 5 模块 → 索引层 → 信息层） | 简中 README「能力架构」 |
+| `architecture.en.svg` | 同上，英文文案 | 英文 README |
+| `architecture.zh-TW.svg` | 同上，繁中文案 | 繁中 README |
 
 图片规范：长边 ≤1600px、单张 ≤300KB。截图类资产统一脱敏——敏感字段遮盖后重导成品，不留可移除遮罩。

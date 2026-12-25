@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1188" viewBox="0 0 1240 1188" font-family="system-ui, -apple-system, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <desc>GameAnima Capability Architecture: Frontend Layer, Index Layer, and Knowledge Layer.</desc>
+  <rect x="0" y="0" width="1240" height="1188" fill="#FFFFFF"/>
+
+  <text x="620" y="46" font-size="32" font-weight="bold" fill="#111827" text-anchor="middle">游戏魂 · 能力架构</text>
+  <text x="620" y="80" font-size="17" fill="#6B7280" text-anchor="middle">让你的 AI 拥有游戏设计的大脑</text>
+
+  <text x="30" y="110" font-size="18" font-weight="bold" fill="#1D4ED8">前端层</text>
+
+  <rect x="30" y="126" width="206" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="133" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">知识图谱</text>
+  <text x="133" y="214" font-size="15" fill="#4B5563" text-anchor="middle">在线浏览 · 3D 大脑 · 公开文档</text>
+
+  <rect x="256" y="126" width="264" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="388" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">MCP 服务</text>
+  <text x="388" y="214" font-size="15" fill="#4B5563" text-anchor="middle">集成 24 个 Agent 工具</text>
+
+  <rect x="540" y="126" width="184" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="632" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">技能注入</text>
+  <text x="632" y="214" font-size="15" fill="#4B5563" text-anchor="middle">那枚查库手册 · 判据唯一源</text>
+
+  <rect x="744" y="126" width="240" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="864" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">专家包</text>
+  <text x="864" y="214" font-size="15" fill="#4B5563" text-anchor="middle">开工先查画像 · 答必带出处</text>
+
+  <rect x="1004" y="126" width="206" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="1107" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">用户画像</text>
+  <text x="1107" y="214" font-size="15" fill="#4B5563" text-anchor="middle">本地设计记录</text>
+
+  <line x1="540" y1="192" x2="531" y2="192" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <polygon points="531,187 531,197 522,192" fill="#3B82F6"/>
+
+  <line x1="744" y1="192" x2="735" y2="192" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <polygon points="735,187 735,197 726,192" fill="#3B82F6"/>
+
+  <line x1="984" y1="192" x2="993" y2="192" stroke="#3B82F6" stroke-width="1.5"/>
+  <polygon points="993,187 993,197 1002,192" fill="#3B82F6"/>
+
+  <polyline points="800,126 800,118 388,118 388,126" fill="none" stroke="#3B82F6" stroke-width="1.5"/>
+  <polygon points="381,118 395,118 388,126" fill="#3B82F6"/>
+  <text x="455" y="112" font-size="11" fill="#1D4ED8" text-anchor="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">直连调工具 · 不经手册</text>
+
+  <line x1="133" y1="258" x2="133" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="388" y1="258" x2="388" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="632" y1="258" x2="632" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="864" y1="258" x2="864" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="1107" y1="258" x2="1107" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <rect x="30" y="282" width="206" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="42" y="294" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="133" y="344" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">在线浏览</text>
+  <rect x="42" y="404" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="133" y="454" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">3D 大脑</text>
+  <rect x="42" y="514" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="133" y="564" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">公开文档</text>
+
+  <rect x="256" y="282" width="264" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="268" y="294" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="326" y="316" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">检索</text>
+  <text x="326" y="340" font-size="11" fill="#6B7280" text-anchor="middle">搜一句 · 找相关</text>
+  <text x="326" y="356" font-size="11" fill="#6B7280" text-anchor="middle">读正文 · 查对白</text>
+  <rect x="393" y="294" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="450" y="316" font-size="12.5" font-weight="bold" fill="#111827" text-anchor="middle">游戏设计方法</text>
+  <text x="450" y="340" font-size="11" fill="#6B7280" text-anchor="middle">数值平衡</text>
+  <text x="450" y="356" font-size="11" fill="#6B7280" text-anchor="middle">设计条目</text>
+  <rect x="268" y="374" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="326" y="396" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">决策编排</text>
+  <text x="326" y="420" font-size="11" fill="#6B7280" text-anchor="middle">给方案</text>
+  <rect x="393" y="374" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="450" y="396" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">来源与角色</text>
+  <text x="450" y="420" font-size="11" fill="#6B7280" text-anchor="middle">查来源 · 查流程</text>
+  <text x="450" y="436" font-size="11" fill="#6B7280" text-anchor="middle">查角色 · 列引用</text>
+  <rect x="268" y="454" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="326" y="476" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">方案与实现</text>
+  <text x="326" y="500" font-size="11" fill="#6B7280" text-anchor="middle">查方案 · 报实现</text>
+  <text x="326" y="516" font-size="11" fill="#6B7280" text-anchor="middle">装检查</text>
+  <rect x="393" y="454" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="450" y="476" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">打分与反馈</text>
+  <text x="450" y="500" font-size="11" fill="#6B7280" text-anchor="middle">领任务 · 交打分</text>
+  <text x="450" y="516" font-size="11" fill="#6B7280" text-anchor="middle">报问题／确认／分享</text>
+  <rect x="268" y="534" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="326" y="556" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">接入与选择</text>
+  <text x="326" y="580" font-size="11" fill="#6B7280" text-anchor="middle">Obsidian · 选工具</text>
+  <rect x="393" y="534" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="450" y="556" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">连通检查</text>
+  <text x="450" y="580" font-size="11" fill="#6B7280" text-anchor="middle">连接自检</text>
+
+  <rect x="540" y="282" width="184" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="552" y="294" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="632" y="330" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">去哪查</text>
+  <text x="632" y="354" font-size="11" fill="#6B7280" text-anchor="middle">三库分流，判错更糟</text>
+  <text x="632" y="371" font-size="11" fill="#6B7280" text-anchor="middle">判不出就反问一句</text>
+  <rect x="552" y="404" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="632" y="440" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">调什么</text>
+  <text x="632" y="464" font-size="11" fill="#6B7280" text-anchor="middle">route → role → 取条目</text>
+  <text x="632" y="481" font-size="11" fill="#6B7280" text-anchor="middle">读正文再下判断</text>
+  <rect x="552" y="514" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="632" y="550" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">怎么引</text>
+  <text x="632" y="574" font-size="11" fill="#6B7280" text-anchor="middle">只放指针，不抄正文</text>
+  <text x="632" y="591" font-size="11" fill="#6B7280" text-anchor="middle">查不到按降级顺序</text>
+
+  <rect x="744" y="282" width="240" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="756" y="294" width="216" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="864" y="330" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">三条铁律</text>
+  <text x="864" y="354" font-size="11" fill="#6B7280" text-anchor="middle">先分流 · 先取证</text>
+  <text x="864" y="371" font-size="11" fill="#6B7280" text-anchor="middle">凡引用必带出处</text>
+  <rect x="756" y="404" width="216" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="864" y="440" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">开工三步</text>
+  <text x="864" y="464" font-size="11" fill="#6B7280" text-anchor="middle">读手册 → 查画像</text>
+  <text x="864" y="481" font-size="11" fill="#6B7280" text-anchor="middle">→ 过三条铁律</text>
+  <rect x="756" y="514" width="216" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="864" y="550" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">包里不带知识副本</text>
+  <text x="864" y="574" font-size="11" fill="#6B7280" text-anchor="middle">现查现读</text>
+  <text x="864" y="591" font-size="11" fill="#6B7280" text-anchor="middle">防第二份真源静默过期</text>
+
+  <rect x="1004" y="282" width="206" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="1016" y="294" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="1107" y="344" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">项目画像 profile.md</text>
+  <rect x="1016" y="404" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="1107" y="454" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">决策记录 decisions.md</text>
+  <rect x="1016" y="514" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="1107" y="564" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">本地目录 .gameanima/</text>
+
+  <line x1="620" y1="686" x2="620" y2="638" stroke="#9CA3AF" stroke-width="2"/>
+  <polygon points="614,638 626,638 620,626" fill="#9CA3AF"/>
+
+  <text x="30" y="672" font-size="18" font-weight="bold" fill="#0E7490">索引层</text>
+
+  <rect x="30" y="688" width="1180" height="88" rx="12" fill="#ECFEFF" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="620" y="722" font-size="26" font-weight="bold" fill="#111827" text-anchor="middle">全库索引与 4 轴立项定位</text>
+  <text x="620" y="752" font-size="17" fill="#4B5563" text-anchor="middle">按主题直达条目，顺关联链找下去</text>
+
+  <line x1="620" y1="826" x2="620" y2="798" stroke="#9CA3AF" stroke-width="2"/>
+  <polygon points="614,798 626,798 620,786" fill="#9CA3AF"/>
+
+  <text x="30" y="812" font-size="18" font-weight="bold" fill="#B45309">信息层</text>
+
+  <rect x="30" y="828" width="575" height="116" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="317" y="874" font-size="23" font-weight="bold" fill="#111827" text-anchor="middle">设计库</text>
+  <text x="317" y="906" font-size="17" fill="#4B5563" text-anchor="middle">方法、公式、案例、取舍（8 大门类）</text>
+
+  <rect x="635" y="828" width="575" height="116" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="922" y="874" font-size="23" font-weight="bold" fill="#111827" text-anchor="middle">剧情语料</text>
+  <text x="922" y="906" font-size="17" fill="#4B5563" text-anchor="middle">11 个题材的对白素材</text>
+
+  <line x1="317" y1="944" x2="317" y2="962" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="922" y1="944" x2="922" y2="962" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <rect x="30" y="966" width="575" height="212" rx="12" fill="#FEFCF5" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="46" y="980" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="178" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">策划与设计</text>
+  <rect x="323" y="980" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="455" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">开发与生产</text>
+  <rect x="46" y="1028" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="178" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">测试与质量</text>
+  <rect x="323" y="1028" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="455" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">发行与增长</text>
+  <rect x="46" y="1076" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="178" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">运营与商业化</text>
+  <rect x="323" y="1076" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="455" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">市场与调研</text>
+  <rect x="46" y="1124" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="178" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">元层</text>
+  <rect x="323" y="1124" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="455" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">其他资料</text>
+
+  <rect x="635" y="966" width="575" height="212" rx="12" fill="#FEFCF5" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="652" y="980" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="738" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">军事</text>
+  <rect x="836" y="980" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="922" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">动作</text>
+  <rect x="1020" y="980" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1106" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">历史</text>
+  <rect x="652" y="1028" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="738" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">奇幻</text>
+  <rect x="836" y="1028" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="922" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">恐怖</text>
+  <rect x="1020" y="1028" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1106" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">悬疑</text>
+  <rect x="652" y="1076" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="738" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">科幻</text>
+  <rect x="836" y="1076" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="922" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">爱情</text>
+  <rect x="1020" y="1076" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1106" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">喜剧</text>
+  <rect x="744" y="1124" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="830" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">纪实</text>
+  <rect x="928" y="1124" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1014" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">西部</text>
+</svg>

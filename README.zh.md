@@ -68,30 +68,7 @@ MCP（Model Context Protocol）是让 AI 客户端标准化接入外部工具与
 
 ### 三层能力架构
 
-```mermaid
-flowchart TB
-  subgraph F["前端层 · 触达与决策通道"]
-    direction LR
-    F1["知识图谱<br/>在线浏览 · 3D 大脑 · 公开文档"]
-    F2["MCP 服务<br/>24 个工具（检索 / 数值 / 方案）"]
-    F3["技能注入<br/>查库手册 · 判据唯一源"]
-    F4["专家包<br/>三条铁律 · 现查不带副本"]
-    F5["用户画像<br/>本地设计记录 .gameanima/（不出本机）"]
-    F4 -->|直连调用| F2
-    F4 -->|读写| F5
-    F4 -.->|判据指向| F3
-    F3 -.->|调用顺序| F2
-  end
-  subgraph I["索引层 · 导航与关联"]
-    IDX["全库索引与 4 轴立项定位（品类 / 题材 / 画风 / 类型）"]
-  end
-  subgraph K["信息层 · 受控资产底座"]
-    direction LR
-    K1["设计库<br/>8 大门类：方法、公式、案例、取舍"]
-    K2["剧情语料<br/>11 个题材的对白素材"]
-  end
-  K --> I --> F
-```
+![游戏魂能力架构图：前端层 5 模块 → 索引层 → 信息层](assets/architecture.svg)
 
 认证优先走 OAuth 浏览器授权，不支持 OAuth 的客户端可用个人密钥作为备用（见下「快速接入」）。全部工具的分类速览见 [docs/tools.md](docs/tools.md)；参数与返回结构以客户端内实际发现的工具 schema 为準。
 

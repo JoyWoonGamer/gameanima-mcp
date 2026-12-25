@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1188" viewBox="0 0 1240 1188" font-family="system-ui, -apple-system, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <desc>GameAnima Capability Architecture: Frontend Layer, Index Layer, and Knowledge Layer.</desc>
+  <rect x="0" y="0" width="1240" height="1188" fill="#FFFFFF"/>
+
+  <text x="620" y="46" font-size="32" font-weight="bold" fill="#111827" text-anchor="middle">遊戲魂 · 能力架構</text>
+  <text x="620" y="80" font-size="17" fill="#6B7280" text-anchor="middle">讓你的 AI 擁有遊戲設計的大腦</text>
+
+  <text x="30" y="110" font-size="18" font-weight="bold" fill="#1D4ED8">前端層</text>
+
+  <rect x="30" y="126" width="206" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="133" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">知識圖譜</text>
+  <text x="133" y="214" font-size="15" fill="#4B5563" text-anchor="middle">線上瀏覽 · 3D 大腦 · 公開文檔</text>
+
+  <rect x="256" y="126" width="264" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="388" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">MCP 服務</text>
+  <text x="388" y="214" font-size="15" fill="#4B5563" text-anchor="middle">整合 24 個 Agent 工具</text>
+
+  <rect x="540" y="126" width="184" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="632" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">技能注入</text>
+  <text x="632" y="214" font-size="15" fill="#4B5563" text-anchor="middle">查庫手冊 · 判據唯一源</text>
+
+  <rect x="744" y="126" width="240" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="864" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">專家包</text>
+  <text x="864" y="214" font-size="15" fill="#4B5563" text-anchor="middle">開工先查畫像 · 答必帶出處</text>
+
+  <rect x="1004" y="126" width="206" height="132" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="1107" y="178" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">用戶畫像</text>
+  <text x="1107" y="214" font-size="15" fill="#4B5563" text-anchor="middle">本地設計記錄</text>
+
+  <line x1="540" y1="192" x2="531" y2="192" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <polygon points="531,187 531,197 522,192" fill="#3B82F6"/>
+
+  <line x1="744" y1="192" x2="735" y2="192" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <polygon points="735,187 735,197 726,192" fill="#3B82F6"/>
+
+  <line x1="984" y1="192" x2="993" y2="192" stroke="#3B82F6" stroke-width="1.5"/>
+  <polygon points="993,187 993,197 1002,192" fill="#3B82F6"/>
+
+  <polyline points="800,126 800,118 388,118 388,126" fill="none" stroke="#3B82F6" stroke-width="1.5"/>
+  <polygon points="381,118 395,118 388,126" fill="#3B82F6"/>
+  <text x="455" y="112" font-size="11" fill="#1D4ED8" text-anchor="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">直連調工具 · 不經手冊</text>
+
+  <line x1="133" y1="258" x2="133" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="388" y1="258" x2="388" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="632" y1="258" x2="632" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="864" y1="258" x2="864" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="1107" y1="258" x2="1107" y2="278" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <rect x="30" y="282" width="206" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="42" y="294" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="133" y="344" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">線上瀏覽</text>
+  <rect x="42" y="404" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="133" y="454" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">3D 大腦</text>
+  <rect x="42" y="514" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="133" y="564" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">公開文檔</text>
+
+  <rect x="256" y="282" width="264" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="268" y="294" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="326" y="316" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">檢索</text>
+  <text x="326" y="340" font-size="11" fill="#6B7280" text-anchor="middle">搜一句 · 找相關</text>
+  <text x="326" y="356" font-size="11" fill="#6B7280" text-anchor="middle">讀正文 · 查對白</text>
+  <rect x="393" y="294" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="450" y="316" font-size="12.5" font-weight="bold" fill="#111827" text-anchor="middle">遊戲設計方法</text>
+  <text x="450" y="340" font-size="11" fill="#6B7280" text-anchor="middle">數值平衡</text>
+  <text x="450" y="356" font-size="11" fill="#6B7280" text-anchor="middle">設計條目</text>
+  <rect x="268" y="374" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="326" y="396" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">決策編排</text>
+  <text x="326" y="420" font-size="11" fill="#6B7280" text-anchor="middle">給方案</text>
+  <rect x="393" y="374" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="450" y="396" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">來源與角色</text>
+  <text x="450" y="420" font-size="11" fill="#6B7280" text-anchor="middle">查來源 · 查流程</text>
+  <text x="450" y="436" font-size="11" fill="#6B7280" text-anchor="middle">查角色 · 列引用</text>
+  <rect x="268" y="454" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="326" y="476" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">方案與實現</text>
+  <text x="326" y="500" font-size="11" fill="#6B7280" text-anchor="middle">查方案 · 報實現</text>
+  <text x="326" y="516" font-size="11" fill="#6B7280" text-anchor="middle">裝檢查</text>
+  <rect x="393" y="454" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="450" y="476" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">打分與回饋</text>
+  <text x="450" y="500" font-size="11" fill="#6B7280" text-anchor="middle">領任務 · 交打分</text>
+  <text x="450" y="516" font-size="11" fill="#6B7280" text-anchor="middle">報問題／確認／分享</text>
+  <rect x="268" y="534" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="326" y="556" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">接入與選擇</text>
+  <text x="326" y="580" font-size="11" fill="#6B7280" text-anchor="middle">Obsidian · 選工具</text>
+  <rect x="393" y="534" width="115" height="70" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="450" y="556" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">連通檢查</text>
+  <text x="450" y="580" font-size="11" fill="#6B7280" text-anchor="middle">連接自檢</text>
+
+  <rect x="540" y="282" width="184" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="552" y="294" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="632" y="330" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">去哪查</text>
+  <text x="632" y="354" font-size="11" fill="#6B7280" text-anchor="middle">三庫分流，判錯更糟</text>
+  <text x="632" y="371" font-size="11" fill="#6B7280" text-anchor="middle">判不出就反問一句</text>
+  <rect x="552" y="404" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="632" y="440" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">調什麼</text>
+  <text x="632" y="464" font-size="11" fill="#6B7280" text-anchor="middle">route → role → 取条目</text>
+  <text x="632" y="481" font-size="11" fill="#6B7280" text-anchor="middle">讀正文再下判斷</text>
+  <rect x="552" y="514" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="632" y="550" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">怎麼引</text>
+  <text x="632" y="574" font-size="11" fill="#6B7280" text-anchor="middle">只放指標，不抄正文</text>
+  <text x="632" y="591" font-size="11" fill="#6B7280" text-anchor="middle">查不到按降級順序</text>
+
+  <rect x="744" y="282" width="240" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="756" y="294" width="216" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="864" y="330" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">三條鐵律</text>
+  <text x="864" y="354" font-size="11" fill="#6B7280" text-anchor="middle">先分流 · 先取證</text>
+  <text x="864" y="371" font-size="11" fill="#6B7280" text-anchor="middle">凡引用必帶出處</text>
+  <rect x="756" y="404" width="216" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="864" y="440" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">開工三步</text>
+  <text x="864" y="464" font-size="11" fill="#6B7280" text-anchor="middle">讀手冊 → 查畫像</text>
+  <text x="864" y="481" font-size="11" fill="#6B7280" text-anchor="middle">→ 过三條鐵律</text>
+  <rect x="756" y="514" width="216" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="864" y="550" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">包裡不帶知識副本</text>
+  <text x="864" y="574" font-size="11" fill="#6B7280" text-anchor="middle">現查現讀</text>
+  <text x="864" y="591" font-size="11" fill="#6B7280" text-anchor="middle">防第二份真源靜默過期</text>
+
+  <rect x="1004" y="282" width="206" height="336" rx="12" fill="#F7FAFF" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="1016" y="294" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="1107" y="344" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">專案畫像 profile.md</text>
+  <rect x="1016" y="404" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="1107" y="454" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">決策記錄 decisions.md</text>
+  <rect x="1016" y="514" width="182" height="90" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="1107" y="564" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">本地目錄 .gameanima/</text>
+
+  <line x1="620" y1="686" x2="620" y2="638" stroke="#9CA3AF" stroke-width="2"/>
+  <polygon points="614,638 626,638 620,626" fill="#9CA3AF"/>
+
+  <text x="30" y="672" font-size="18" font-weight="bold" fill="#0E7490">索引層</text>
+
+  <rect x="30" y="688" width="1180" height="88" rx="12" fill="#ECFEFF" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="620" y="722" font-size="26" font-weight="bold" fill="#111827" text-anchor="middle">全庫索引與 4 軸立項定位</text>
+  <text x="620" y="752" font-size="17" fill="#4B5563" text-anchor="middle">按主題直達條目，順關聯鏈找下去</text>
+
+  <line x1="620" y1="826" x2="620" y2="798" stroke="#9CA3AF" stroke-width="2"/>
+  <polygon points="614,798 626,798 620,786" fill="#9CA3AF"/>
+
+  <text x="30" y="812" font-size="18" font-weight="bold" fill="#B45309">資訊層</text>
+
+  <rect x="30" y="828" width="575" height="116" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="317" y="874" font-size="23" font-weight="bold" fill="#111827" text-anchor="middle">設計庫</text>
+  <text x="317" y="906" font-size="17" fill="#4B5563" text-anchor="middle">方法、公式、案例、取捨（8 大門類）</text>
+
+  <rect x="635" y="828" width="575" height="116" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="922" y="874" font-size="23" font-weight="bold" fill="#111827" text-anchor="middle">劇情語料</text>
+  <text x="922" y="906" font-size="17" fill="#4B5563" text-anchor="middle">11 個題材的對白素材</text>
+
+  <line x1="317" y1="944" x2="317" y2="962" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="922" y1="944" x2="922" y2="962" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <rect x="30" y="966" width="575" height="212" rx="12" fill="#FEFCF5" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="46" y="980" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="178" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">策劃與設計</text>
+  <rect x="323" y="980" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="455" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">開發與生產</text>
+  <rect x="46" y="1028" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="178" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">測試與品質</text>
+  <rect x="323" y="1028" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="455" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">發行與增長</text>
+  <rect x="46" y="1076" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="178" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">營運與商業化</text>
+  <rect x="323" y="1076" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="455" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">市場與調研</text>
+  <rect x="46" y="1124" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="178" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">元層</text>
+  <rect x="323" y="1124" width="265" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="455" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">其他資料</text>
+
+  <rect x="635" y="966" width="575" height="212" rx="12" fill="#FEFCF5" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="652" y="980" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="738" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">軍事</text>
+  <rect x="836" y="980" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="922" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">動作</text>
+  <rect x="1020" y="980" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1106" y="1006" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">歷史</text>
+  <rect x="652" y="1028" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="738" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">奇幻</text>
+  <rect x="836" y="1028" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="922" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">恐怖</text>
+  <rect x="1020" y="1028" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1106" y="1054" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">悬疑</text>
+  <rect x="652" y="1076" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="738" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">科幻</text>
+  <rect x="836" y="1076" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="922" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">愛情</text>
+  <rect x="1020" y="1076" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1106" y="1102" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">喜劇</text>
+  <rect x="744" y="1124" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="830" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">紀實</text>
+  <rect x="928" y="1124" width="172" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1014" y="1150" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">西部</text>
+</svg>
