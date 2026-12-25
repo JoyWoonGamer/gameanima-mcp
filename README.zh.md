@@ -66,7 +66,34 @@ MCP（Model Context Protocol）是让 AI 客户端标准化接入外部工具与
 
 ![它怎么工作：客户端 → gameanima.com/mcp → 工具集 → 知识池双检索 → 带出处的回答](assets/how-it-works.svg)
 
-认证走 OAuth 浏览器授权或个人密钥（见下「快速接入」）。全部工具的分类速览见 [docs/tools.md](docs/tools.md)；参数与返回结构以客户端内实际发现的工具 schema 为准。
+### 三层能力架构
+
+```mermaid
+flowchart TB
+  subgraph F["前端层 · 触达与决策通道"]
+    direction LR
+    F1["知识图谱<br/>在线浏览 · 3D 大脑 · 公开文档"]
+    F2["MCP 服务<br/>24 个工具（检索 / 数值 / 方案）"]
+    F3["技能注入<br/>查库手册 · 判据唯一源"]
+    F4["专家包<br/>三条铁律 · 现查不带副本"]
+    F5["用户画像<br/>本地设计记录 .gameanima/（不出本机）"]
+    F4 -->|直连调用| F2
+    F4 -->|读写| F5
+    F4 -.->|判据指向| F3
+    F3 -.->|调用顺序| F2
+  end
+  subgraph I["索引层 · 导航与关联"]
+    IDX["全库索引与 4 轴立项定位（品类 / 题材 / 画风 / 类型）"]
+  end
+  subgraph K["信息层 · 受控资产底座"]
+    direction LR
+    K1["设计库<br/>8 大门类：方法、公式、案例、取舍"]
+    K2["剧情语料<br/>11 个题材的对白素材"]
+  end
+  K --> I --> F
+```
+
+认证优先走 OAuth 浏览器授权，不支持 OAuth 的客户端可用个人密钥作为备用（见下「快速接入」）。全部工具的分类速览见 [docs/tools.md](docs/tools.md)；参数与返回结构以客户端内实际发现的工具 schema 为準。
 
 ## 文档导航
 
@@ -97,9 +124,9 @@ MCP（Model Context Protocol）是让 AI 客户端标准化接入外部工具与
 
 ### 30 秒一句话接入（不用手改 JSON）
 
-直接把下面这句话发给你的 AI 客户端（Claude Code / Cursor / Windsurf / Codex / Qoder 等），让它引导你登录拿密钥并自动写好配置：
+直接把下面这句话发给你的 AI 客户端（Claude Code / Cursor / Windsurf / Codex / Qoder 等），让它自动写好配置并引导你完成 **OAuth 登录授权**：
 
-> 帮我接入游戏魂 MCP（`https://gameanima.com/mcp`），引导我登录获取密钥，按你的客户端格式写入配置，并验证连接。
+> 帮我接入游戏魂 MCP（`https://gameanima.com/mcp`），按你的客户端格式写入配置，引导我完成 OAuth 登录授权，并验证连接。
 
 - **12 类高频场景提示词与工具对照**（写新游戏草案 / 查数值平衡 / 写系统方案 / 写对白台词等）：[gameanima.com/public/usage.html](https://gameanima.com/public/usage.html)
 - **官方接入文档**（与官网首页「接入 MCP」按钮同一入口）：[gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)

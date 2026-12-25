@@ -66,7 +66,34 @@ Connect your own MCP client (Claude Code, Codex, Cursor, VS Code / Copilot, Herm
 
 ![How it works: your MCP client → gameanima.com/mcp → tool set → dual-pool retrieval → sourced answers](assets/how-it-works.en.svg)
 
-Authentication is OAuth browser authorization or a personal key (see "Quick start" below). Full tool reference: [docs/tools.md](docs/tools.md) (Chinese); parameter details follow the tool schemas your client actually discovers.
+### Capability architecture
+
+```mermaid
+flowchart TB
+  subgraph F["Frontend Layer · Access & Decision Channels"]
+    direction LR
+    F1["Web & 3D Brain<br/>Browse · Graph · Public Docs"]
+    F2["MCP Service<br/>24 tools (Recall / Balance / Plans)"]
+    F3["Skill Injection<br/>gameanima-query playbook"]
+    F4["Expert Pack<br/>3 iron rules · live query only"]
+    F5["Local Profile<br/>.gameanima/ (stays local)"]
+    F4 -->|direct call| F2
+    F4 -->|read/write| F5
+    F4 -.->|rule pointer| F3
+    F3 -.->|tool order| F2
+  end
+  subgraph I["Index Layer · Navigation & Links"]
+    IDX["Global Index & 4-Axis Positioning (category / theme / style / type)"]
+  end
+  subgraph K["Knowledge Layer · Controlled Assets"]
+    direction LR
+    K1["Design Library<br/>8 categories: methods, formulas, cases"]
+    K2["Narrative Corpus<br/>Dialogue across 11 genres"]
+  end
+  K --> I --> F
+```
+
+Authentication prefers OAuth browser authorization (`PKCE`, `mcp:access`), with personal keys as fallback for clients without OAuth (see "Quick start" below). Full tool reference: [docs/en/tools.md](docs/en/tools.md); parameter details follow the tool schemas your client actually discovers.
 
 ## Documentation map
 
@@ -95,9 +122,9 @@ The five demos below are real production call logs (re-verified 2026-12-10) — 
 
 ### 30-second one-line setup (no manual JSON)
 
-Send this single sentence to your AI client (Claude Code, Cursor, Windsurf, Codex, Qoder, etc.) and let it guide you through signing in for an API key and writing the config:
+Send this single sentence to your AI client (Claude Code, Cursor, Windsurf, Codex, Qoder, etc.) and let it write the config and guide you through **OAuth sign-in**:
 
-> Connect me to the GameAnima MCP (`https://gameanima.com/mcp`), guide me to sign in for an API key, write the config for your client, and verify the connection.
+> Connect me to the GameAnima MCP (`https://gameanima.com/mcp`), write the config for your client, guide me through OAuth sign-in, and verify the connection.
 
 - **12 scenario prompts & tool mapping** (draft a new game, diagnose balance, design a system, write dialogue, etc.): [gameanima.com/public/usage.html](https://gameanima.com/public/usage.html)
 - **Official access docs** (same entry as the "Connect MCP" button on gameanima.com): [gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)

@@ -66,7 +66,34 @@ MCP（Model Context Protocol）是讓 AI 用戶端標準化接入外部工具與
 
 ![它怎麼工作：用戶端 → gameanima.com/mcp → 工具集 → 知識池雙檢索 → 帶出處的回答](assets/how-it-works.zh-TW.svg)
 
-認證走 OAuth 瀏覽器授權或個人密鑰（見下「快速接入」）。全部工具的分類速覽見 [docs/tools.md](docs/zh-TW/tools.md)；參數與返回結構以用戶端內實際發現的工具 schema 為準。
+### 三層能力架構
+
+```mermaid
+flowchart TB
+  subgraph F["前端層 · 觸達與決策通道"]
+    direction LR
+    F1["知識圖譜<br/>線上瀏覽 · 3D 大腦 · 公開文檔"]
+    F2["MCP 服務<br/>24 個工具（檢索 / 數值 / 方案）"]
+    F3["技能注入<br/>查庫手冊 · 判據唯一源"]
+    F4["專家包<br/>三條鐵律 · 現查不帶副本"]
+    F5["用戶畫像<br/>本地設計記錄 .gameanima/（不出本機）"]
+    F4 -->|直連調用| F2
+    F4 -->|讀寫| F5
+    F4 -.->|判據指向| F3
+    F3 -.->|調用順序| F2
+  end
+  subgraph I["索引層 · 導航與關聯"]
+    IDX["全庫索引與 4 軸立項定位（品類 / 題材 / 畫風 / 類型）"]
+  end
+  subgraph K["資訊層 · 受控資產底座"]
+    direction LR
+    K1["設計庫<br/>8 大門類：方法、公式、案例、取捨"]
+    K2["劇情語料<br/>11 個題材的對白素材"]
+  end
+  K --> I --> F
+```
+
+認證優先走 OAuth 瀏覽器授權，不支援 OAuth 的用戶端可用個人密鑰作為備用（見下「快速接入」）。全部工具的分類速覽見 [docs/tools.md](docs/zh-TW/tools.md)；參數與返回結構以用戶端內實際發現的工具 schema 為準。
 
 ## 文檔導航
 
@@ -97,9 +124,9 @@ MCP（Model Context Protocol）是讓 AI 用戶端標準化接入外部工具與
 
 ### 30 秒一句話接入（不用手改 JSON）
 
-直接把下面這句話發給你的 AI 用戶端（Claude Code / Cursor / Windsurf / Codex / Qoder 等），讓它引導你登入取得金鑰並自動寫好設定：
+直接把下面這句話發給你的 AI 用戶端（Claude Code / Cursor / Windsurf / Codex / Qoder 等），讓它自動寫好設定並引導你完成 **OAuth 登入授權**：
 
-> 幫我接入遊戲魂 MCP（`https://gameanima.com/mcp`），引導我登入取得金鑰，依你的用戶端格式寫入設定，並驗證連線。
+> 幫我接入遊戲魂 MCP（`https://gameanima.com/mcp`），按你的用戶端格式寫入設定，引導我完成 OAuth 登入授權，並驗證連線。
 
 - **12 類高頻場景提示詞與工具對照**（寫新遊戲草案 / 查數值平衡 / 寫系統方案 / 寫對白台詞等）：[gameanima.com/public/usage.html](https://gameanima.com/public/usage.html)
 - **官方接入文檔**（與官網首頁「接入 MCP」按鈕同一入口）：[gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)
