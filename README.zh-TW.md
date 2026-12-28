@@ -80,7 +80,7 @@ MCP（Model Context Protocol）是讓 AI 用戶端標準化接入外部工具與
 | [docs/knowledge-base.md](docs/zh-TW/knowledge-base.md) | 知識庫裡有什麼：規模快照、模組構成、證據分級、檢索原理 |
 | [docs/faq.md](docs/zh-TW/faq.md) | 常見問題：賬戶與權限、接入與工具、服務邊界、回饋 |
 | [docs/clients/README.md](docs/zh-TW/clients/README.md) | 分用戶端設定示例與驗證狀態表 |
-| [技能包安裝說明](skills/安装說明.zh-TW.md) | 專家技能包：下載 ZIP，裝到豆包／Codex／Qoder 等用戶端 |
+| [技能包安裝說明](skills/安装说明.zh-TW.md) | 專家技能包：下載 ZIP，裝到豆包／Codex／Qoder 等用戶端 |
 | [安全與隱私](docs/zh-TW/security-and-privacy.md) | 數據流向、權限與隱私邊界 |
 | [真實範例](examples/demos/zh-TW/) | 五個真實生產調用演示 |
 | [貢獻指南](CONTRIBUTING.zh-TW.md) · [變更記錄](CHANGELOG.md) · [漏洞報告](SECURITY.zh-TW.md) · [行為準則](CODE_OF_CONDUCT.md) | 貢獻、變更記錄、漏洞報告、行為準則 |
