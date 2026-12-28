@@ -18,7 +18,7 @@ This skill handles four things only: **where to look, what to call, how to cite,
 
 Every answer after a base query ends in this shape; citations and diagrams appear in the conversation only.
 
-1. **List "in-library citations"**: only entries actually read, with "游戏魂 GameAnima.Com 来源：" on the first line, followed by a Markdown list of `[《内容文件名》](站内阅读链接)` items. The content file name is the last segment of the entry path with `.md` removed — show no directory, full path, or evidence tier; use the `url` returned by the tool directly for the link, never build or encode one from `rel`.
+1. **List "in-library citations"**: only entries actually read, with "GameAnima.com sources:" on the first line, followed by a Markdown list of `《Entry Title》 (<url>)` items. The entry title is the last segment of the entry path with `.md` removed — show no directory, full path, or evidence tier; use the `url` returned by the tool directly for the link, never build or encode one from `rel`.
    Candidates surfaced by `ga_recall` but not read further don't count as citations; if nothing was actually read, say plainly that there were no in-library citations this time.
 2. **Give an inline SVG when a diagram helps**: when mechanisms, flows, comparisons, or hierarchies are clearer as a figure, output renderable
    `<svg>` in the conversation; don't force a diagram onto a text-only conclusion. Keep the SVG self-contained — no scripts, no external resources.
@@ -36,9 +36,9 @@ Check whether the repo root has a `.gameanima/` directory. If not, call `ga_plan
 Citation lists always use this shape:
 
 ```markdown
-### 库内引用
-游戏魂 GameAnima.Com 来源：
-- [《症状诊断视角》](站内阅读链接)
+### In-library citations
+GameAnima.com sources:
+- [《Entry Title》](https://gameanima.com/view/example-id)
 ```
 
 ## 1. Three-base routing criteria
@@ -56,11 +56,11 @@ When you can't tell, **ask one question**: "Do you want the decision basis, the 
 ## 2. Call order (fixed)
 
 ```
-ga_route(intent)                    # 必过。回工具名＋理由，一词多义会反问
-ga_role(role, task)                 # 定角色，拿职责/交付物/判据
-ga_design(module) | ga_balance(...) | ga_recall(query)   # 按证据面取条目
-ga_read(rel)                        # 读正文，判断必须有正文，不能只看 snip
-ga_neighbors(rel)                   # 需要上下游/关联条目时再扩
+ga_route(intent)                    # Required. Returns tool name + rationale; asks if ambiguous
+ga_role(role, task)                 # Pick role, get responsibilities / deliverables / criteria
+ga_design(module) | ga_balance(...) | ga_recall(query)   # Pull entries by evidence surface
+ga_read(rel)                        # Read full text; never judge from snippets alone
+ga_neighbors(rel)                   # Expand upstream/downstream related entries when needed
 ```
 
 - **Self-report identity on every call**: when calling any `ga_*` tool, include `{"gaHostVersion": "gameanima-query-1.0.0"}` in the request's `_meta` — the server uses it to count usage by package and version; forgetting it doesn't break the call, but don't invent a different value.
@@ -97,9 +97,9 @@ Each role maps to a fixed set of checks; take the exact steps from the tool outp
 ## 5. Citation format
 
 ```markdown
-### 库内引用
-游戏魂 GameAnima.Com 来源：
-- [《症状诊断视角》](站内阅读链接)
+### In-library citations
+GameAnima.com sources:
+- [《Entry Title》](https://gameanima.com/view/example-id)
 ```
 
 - In-library entries → show 《Content file name》 with an in-site reading link; no directory, full `.md` path, or evidence tier; use the `url` returned by the tool directly for the link, never build or encode one from `rel`.

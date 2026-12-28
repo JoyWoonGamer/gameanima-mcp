@@ -1,6 +1,6 @@
 # GameAnima MCP — Give your AI a game design brain
 
-![GameAnima MCP](https://img.shields.io/badge/MCP-server-blue) ![license](https://img.shields.io/badge/license-limited--access-orange) ![protocol](https://img.shields.io/badge/protocol-MCP-blueviolet) ![docs](https://img.shields.io/badge/docs-中文%20%7C%20EN-green) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-active-brightgreen)](https://registry.modelcontextprotocol.io/v0/servers/com.gameanima%2Fmcp/versions/0.1.2051)
+![GameAnima MCP](https://img.shields.io/badge/MCP-server-blue) ![license](https://img.shields.io/badge/license-limited--access-orange) ![protocol](https://img.shields.io/badge/protocol-MCP-blueviolet) ![docs](https://img.shields.io/badge/docs-中文%20%7C%20EN-green) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-brightgreen)](https://gameanima.com/public/en/docs.html#mcp)
 
 > In the age of AI-assisted game production, what is missing most? The design document.
 
@@ -10,7 +10,7 @@ MCP (Model Context Protocol) is an open protocol that lets AI clients connect to
 
 > [!NOTE]
 > Who it's for: game designers, producers, and AI agents that need grounded game-design answers. Every conclusion carries its source entry, evidence grade, and verifiable excerpt — no guesswork; numbers are recomputable, and human decisions are flagged as such.
-> Works with any client that speaks remote MCP (HTTP). Ready-made setup for Claude Code, Codex, opencode, Qoder, WorkBuddy and Hermes — see the [client setup guide](docs/clients/README.md).
+> Works with any client that speaks remote MCP (HTTP). Ready-made setup for Claude Code, Codex, opencode, Qoder, WorkBuddy and Hermes — see the [client setup guide](docs/en/clients/README.md).
 
 ![GameAnima knowledge graph: linked design notes with hub-and-spoke navigation](assets/knowledge-graph.webp)
 
@@ -76,14 +76,14 @@ Authentication prefers OAuth browser authorization (`PKCE`, `mcp:access`), with 
 
 | Document | What's inside |
 |---|---|
-| [docs/tools.md](docs/en/tools.md) | All tools in five groups |
-| [docs/knowledge-base.md](docs/en/knowledge-base.md) | What's in the knowledge base: scale snapshot, modules, evidence tiers, retrieval |
-| [docs/faq.md](docs/en/faq.md) | FAQ: accounts, access, service boundaries, feedback |
-| [docs/clients/README.md](docs/en/clients/README.md) | Per-client config examples |
-| [skills/installation.md](skills/en/安装说明.md) | Expert skill package: download the ZIP and install it into your own client |
-| [docs/security-and-privacy.md](docs/en/security-and-privacy.md) | Data flow, permissions, privacy boundaries |
+| [docs/en/tools.md](docs/en/tools.md) | All tools in five groups |
+| [docs/en/knowledge-base.md](docs/en/knowledge-base.md) | What's in the knowledge base: scale snapshot, modules, evidence tiers, retrieval |
+| [docs/en/faq.md](docs/en/faq.md) | FAQ: accounts, access, service boundaries, feedback |
+| [docs/en/clients/README.md](docs/en/clients/README.md) | Per-client config examples |
+| [skills/en/install.md](skills/en/install.md) | Expert skill package: download the ZIP and install it into your own client |
+| [docs/en/security-and-privacy.md](docs/en/security-and-privacy.md) | Data flow, permissions, privacy boundaries |
 | [examples/demos/en/](examples/demos/en/) | Five real production call demos |
-| [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) | Contributing, change log, vulnerability reports (Chinese) |
+| [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributing, changelog, security policy, code of conduct |
 
 ## Real examples
 
@@ -103,15 +103,15 @@ Send this single sentence to your AI client (Claude Code, Cursor, Windsurf, Code
 
 > Connect me to the GameAnima MCP (`https://gameanima.com/mcp`), write the config for your client, guide me through OAuth sign-in, and verify the connection.
 
-- **12 scenario prompts & tool mapping** (draft a new game, diagnose balance, design a system, write dialogue, etc.): [gameanima.com/public/usage.html](https://gameanima.com/public/usage.html)
-- **Official access docs** (same entry as the "Connect MCP" button on gameanima.com): [gameanima.com/public/docs.html](https://gameanima.com/public/docs.html)
+- **12 scenario prompts & tool mapping** (draft a new game, diagnose balance, design a system, write dialogue, etc.): [gameanima.com/public/usage.html](https://gameanima.com/public/usage.html) (Chinese page)
+- **Official access docs** (same entry as the "Connect MCP" button on gameanima.com): [gameanima.com/public/en/docs.html](https://gameanima.com/public/en/docs.html)
 
 Prerequisite: a GameAnima account with MCP access permission (not every registered account has access immediately).
 
 1. Add the remote endpoint in your client: `https://gameanima.com/mcp`
 2. Auth: prefer OAuth browser authorization (PKCE, scope `mcp:access`). Clients without OAuth can use a personal key: generate one on your account page (shown only once) and send it as an `Authorization: Bearer ***` header. **Never put keys in query strings or issues.**
 3. Self-check: ask your agent to call `ga_ping` and confirm the connection status and the tools it exposes.
-4. Per-client config examples: [client setup](docs/clients/README.md)
+4. Per-client config examples: [client setup](docs/en/clients/README.md)
 
 One-click install (you still need to log in or authorize after adding the config; verification level per host is noted below):
 
@@ -121,7 +121,7 @@ One-click install (you still need to log in or authorize after adding the config
 codex mcp add gameanima --url https://gameanima.com/mcp --bearer-token-env-var GAMEANIMA_KEY
 ```
 
-Configured by file: **Qoder**, **WorkBuddy**, **Hermes** — see the [client setup guide](docs/clients/README.md) for config examples.
+Configured by file: **Qoder**, **WorkBuddy**, **Hermes** — see the [client setup guide](docs/en/clients/README.md) for config examples.
 
 Needs your own account or model: **Claude Code** (sign in with your own Claude account), **opencode** (depends on the model you choose):
 
@@ -130,21 +130,21 @@ claude mcp add --transport http -s user gameanima https://gameanima.com/mcp -H "
 opencode mcp add gameanima --url https://gameanima.com/mcp --header "Authorization=Bearer <your-personal-key>"
 ```
 
-"Supported" status follows the [client setup guide](docs/clients/README.md): the clients listed there work as described; for anything else, connect it as a remote MCP server using the generic config.
+"Supported" status follows the [client setup guide](docs/en/clients/README.md): the clients listed there work as described; for anything else, connect it as a remote MCP server using the generic config.
 
 ## Data & permissions
 
-- Query content is sent to GameAnima servers; results may then be sent to the model vendor you choose. Processing is not purely local. See [Security & privacy](docs/security-and-privacy.md).
+- Query content is sent to GameAnima servers; results may then be sent to the model vendor you choose. Processing is not purely local. See [Security & privacy](docs/en/security-and-privacy.md).
 - Content access is controlled by account permissions; a 403 means the connection succeeded but this account cannot read that content.
 - You are never required to upload full design documents or private GDDs through feedback channels; submit only the constraints needed to answer your query.
 
 ## Feedback & security
 
 - If this MCP access kit helps your game design or AI workflow, feel free to leave a **Star** ⭐️ in the top right to support ongoing updates.
-- Access problems, sourcing questions, or capability suggestions: open an Issue in this repository (enabled once the repo is public; **do not** attach keys, account emails, internal paths, database content, or full sessions).
+- Access problems, sourcing questions, or capability suggestions: open an Issue in this repository (**do not** attach keys, account emails, internal paths, database content, or full sessions).
 - Vulnerability reports: see [SECURITY.md](SECURITY.md). Not collected via public issues.
 
 ## License & terms
 
-- Materials license: see [LICENSE](LICENSE) (limited access-materials license; draft — final terms and scope to be confirmed by the rights holder before formal release). No rights are granted to the GameAnima server side, knowledge-base content, or trademarks.
+- Materials license: see [LICENSE](LICENSE) (limited access-materials license). No rights are granted to the GameAnima server side, knowledge-base content, or trademarks.
 - Service terms, quotas, and account policy follow the official site's terms. This repository makes no unverified promises such as "unlimited free usage", "supports all clients", or "certified safe by official catalogs".

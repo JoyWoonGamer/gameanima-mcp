@@ -1,14 +1,15 @@
 ---
-name: 能力建议
-about: 新能力、新客户端适配、文档改进建议
-title: "[建议] "
+name: Feature Suggestion / 能力建议
+about: New capabilities, client guides, or documentation improvements (新能力、客户端适配、文档改进)
+title: "[Suggestion] "
 labels: enhancement
 ---
 
-**建议内容**：（一句话说清想要什么）
+**Suggestion / 建议内容**: (One sentence describing what you want)
 
-**场景**：（你在什么工作里遇到什么缺口；**禁止**附私有项目数据、未公开机制、商业信息）
+**Use case / 场景**:
+(What gap you hit. **Never** attach private project data, unannounced mechanics, or commercial info.)
 
-**现状 workaround**：（目前怎么绕的）
+**Current workaround / 现状 workaround**:
 
-**你认为的边界**：（这个能力不该做什么——我们会把排除条款写进文档）
+**Suggested scope / 边界建议**: (What this should *not* do)

@@ -1,22 +1,24 @@
-# CONTRIBUTING
+# Contributing
 
-## 接受什么
+> Language: **English** (current) · [简体中文](CONTRIBUTING.zh.md) · [繁體中文](CONTRIBUTING.zh-TW.md)
 
-- 文档错漏、表述歧义、失效链接；
-- 客户端配置样例的错误与版本差异（请附宿主名称与版本、实测结果）；
-- 接入问题的复现反馈（客户端与版本、认证方式、脱敏错误文本、时间、最小复现步骤）。
+## What we accept
 
-## 不接受什么
+- Documentation typos, ambiguities, and broken links.
+- Corrections and version notes for client configuration examples (include host name, version, and observed behavior).
+- Reproducible reports for access issues (client and version, auth method, redacted error text, timestamp, minimal steps to reproduce).
 
-- **业务实现 PR**：服务端、知识库加工、路由算法等业务实现不在本仓库，也不通过 PR 接收；
-- 通过 issue 或 PR 申请服务端业务源码或未公开的知识库内容；
-- 含敏感附件的提交（密钥、账户邮件、内部路径、数据库内容、真实商业文档、完整会话）。
+## What we do not accept
 
-## 贡献授权
+- **Implementation PRs**: the GameAnima server, knowledge-base pipeline, and routing logic do not live in this repository and are not accepted via PR.
+- Issues or PRs requesting closed server source code or unpublished knowledge-base content.
+- Submissions containing sensitive data (API keys, account emails, internal paths, database dumps, private GDDs, or full transcripts).
 
-提交 PR 即视为你授予项目对该贡献内容在「公开接入材料」范围内的使用权；你不保留对第三方材料的转授权权利——含第三方版权的内容（书页、原图、他人文本）请勿提交。
+## Contribution terms
 
-## 演示与截图
+By opening a pull request, you grant this project permission to use your contribution as part of these public access materials. Do not submit third-party copyrighted material (book scans, original artwork, or text you do not have rights to license).
 
-- 演示材料必须有真实调用记录；没有真实输出前只写准备项，不生成假截图。
-- 截图统一脱敏：敏感字段遮盖后**重导成品**，不能只覆盖一层可移除的遮罩。
+## Demos and screenshots
+
+- Demo write-ups must be grounded in real tool outputs — never fabricate screenshots or conversations.
+- Redact screenshots properly by exporting flattened images after masking sensitive fields (do not leave removable overlays).

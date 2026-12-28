@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Documentation (EN)
+    url: https://gameanima.com/public/en/docs.html
+    about: MCP setup guides, OAuth flow, and terms.
+  - name: 官方文档（简体中文）
+    url: https://gameanima.com/public/docs.html
+    about: 接入指南、OAuth 授权与使用条款。
+  - name: Security Policy
+    url: https://github.com/JoyWoonGamer/gameanima-mcp/security/policy
+    about: Do not report security vulnerabilities in public issues.

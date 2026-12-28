@@ -1,6 +1,6 @@
 # 游戏魂 MCP · GameAnima MCP — 让你的 AI 拥有游戏设计的大脑
 
-![GameAnima MCP](https://img.shields.io/badge/MCP-server-blue) ![license](https://img.shields.io/badge/license-limited--access-orange) ![protocol](https://img.shields.io/badge/protocol-MCP-blueviolet) ![docs](https://img.shields.io/badge/docs-中文%20%7C%20EN-green) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-active-brightgreen)](https://registry.modelcontextprotocol.io/v0/servers/com.gameanima%2Fmcp/versions/0.1.2051)
+![GameAnima MCP](https://img.shields.io/badge/MCP-server-blue) ![license](https://img.shields.io/badge/license-limited--access-orange) ![protocol](https://img.shields.io/badge/protocol-MCP-blueviolet) ![docs](https://img.shields.io/badge/docs-中文%20%7C%20EN-green) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-brightgreen)](https://gameanima.com/public/docs.html#mcp)
 
 > AI助力游戏制作时代，最缺的是什么？是策划案。
 
@@ -83,7 +83,7 @@ MCP（Model Context Protocol）是让 AI 客户端标准化接入外部工具与
 | [skills/安装说明.md](skills/安装说明.md) | 专家技能包：下载 ZIP，装到豆包／Codex／Qoder 等客户端 |
 | [docs/security-and-privacy.md](docs/security-and-privacy.md) | 数据流向、权限与隐私边界 |
 | [examples/demos/](examples/demos/) | 五个真实生产调用演示 |
-| [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) | 贡献、变更记录、漏洞报告 |
+| [CONTRIBUTING.zh.md](CONTRIBUTING.zh.md) · [CHANGELOG.zh.md](CHANGELOG.zh.md) · [SECURITY.zh.md](SECURITY.zh.md) · [行为准则](CODE_OF_CONDUCT.md) | 贡献指南、变更记录、漏洞报告、行为准则 |
 
 ## 真实示例
 
@@ -144,10 +144,10 @@ opencode mcp add gameanima --url https://gameanima.com/mcp --header "Authorizati
 ## 反馈与安全
 
 - 如果这套接入套件与设计决策层对你的游戏策划或 AI 工作流有帮助，欢迎在右上角点一颗 **Star** ⭐️ 支持持续更新。
-- 接入问题、内容来源问题、能力建议：走本仓库 Issues（仓库公开后启用；**不要**附密钥、账户邮件、内部路径、数据库内容或完整会话）。
-- 漏洞报告：见 [SECURITY.md](SECURITY.md)。不通过公开 issue 收漏洞。
+- 接入问题、内容来源问题、能力建议：走本仓库 Issues（**不要**附密钥、账户邮件、内部路径、数据库内容或完整会话）。
+- 漏洞报告：见 [SECURITY.zh.md](SECURITY.zh.md)（英文版见 [SECURITY.md](SECURITY.md)）。不通过公开 issue 收漏洞。
 
 ## 许可与服务条款
 
-- 本仓库材料许可：见 [LICENSE](LICENSE)（有限接入资料许可；草稿，正式条款发布前由权利主体确认主体与范围）。不授予游戏魂服务端、知识库内容或商标的授权。
+- 本仓库材料许可：见 [LICENSE](LICENSE)（有限接入资料许可）。不授予游戏魂服务端、知识库内容或商标的授权。
 - 服务条款、额度与账户政策以官网条款为准。本仓库不承诺「无限免费」「已支持所有客户端」「官方目录认证安全」等未经验证的说法。

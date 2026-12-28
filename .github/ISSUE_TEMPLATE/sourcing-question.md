@@ -1,14 +1,15 @@
 ---
-name: 内容来源问题
-about: 条目出处、证据等级、版权与适用边界
-title: "[来源] "
+name: Sourcing Question / 内容来源问题
+about: Entry citations, evidence tiers, copyright, or scope boundaries (出处、证据等级、版权与边界)
+title: "[Sourcing] "
 labels: sourcing
 ---
 
-**条目**：（标题或 gameanima.com/view/ 链接）
+**Entry / 条目**: (Title or `gameanima.com/view/` link)
 
-**问题类型**：出处存疑 ／ 证据等级疑问 ／ 版权或授权 ／ 适用边界不清
+**Category / 问题类型**: Citation question / Evidence tier / Copyright or license / Scope boundary
 
-**具体情况**：（你看到的内容与疑问；**禁止**附私有文档、完整策划案、第三方版权材料原件）
+**Details / 具体情况**:
+(What you noticed. **Never** attach private GDDs or copyrighted full texts.)
 
-**你期望的核查方式**：（例：希望看到来源标注／希望说明不适用场景）
+**Expected follow-up / 期望核查方式**:

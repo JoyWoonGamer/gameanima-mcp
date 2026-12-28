@@ -1,6 +1,17 @@
-# SECURITY
+# Security Policy
 
-- 漏洞请走游戏魂明确批准的私人渠道报告。**渠道建立前，本文件不填任何安全邮箱、不公开收漏洞**；渠道确定后更新本文件并在此处注明。
-- 在私人渠道可用之前，请勿在公开 issue、讨论或演示材料中发布漏洞细节。
-- 不要在任何反馈材料中上传：API 密钥、账户邮件、内部路径、数据库内容、完整会话记录。
-- 本服务不承诺「已通过安全审计」；外部内容仍可能存在提示注入风险。高影响动作由宿主客户端与用户确认，接入材料不要求安装任何钩子。
+> Language: **English** (current) · [简体中文](SECURITY.zh.md) · [繁體中文](SECURITY.zh-TW.md)
+
+## Reporting a vulnerability
+
+- Please report security vulnerabilities privately via **GitHub Private Vulnerability Reporting** on this repository's **Security** tab (if enabled), or through an officially designated private channel published on [gameanima.com](https://gameanima.com/public/en/docs.html).
+- Do **not** disclose vulnerability details in public issues, discussions, pull requests, or demo write-ups.
+
+## What never to upload
+
+Never include API keys, OAuth tokens, account emails, internal paths, database contents, or full conversation logs in any issue, PR, or report.
+
+## Scope & disclaimers
+
+- This service makes no claim of having passed a third-party security audit.
+- External content retrieved during tool calls may carry prompt-injection risk. High-impact actions should always be confirmed by the host client and the user. These access materials do not require installing any hooks.

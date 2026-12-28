@@ -1,18 +1,19 @@
 ---
-name: 接入问题
-about: 客户端连接、认证、调用异常
-title: "[接入] "
+name: Access Issue / 接入问题
+about: Client connection, OAuth/key auth, or tool-call errors (客户端连接、认证、调用异常)
+title: "[Access] "
 labels: access
 ---
 
-**客户端与版本**：（例：Claude Code 1.x / Cursor 2026.11）
+**Client & version / 客户端与版本**: (e.g., Claude Code 1.x / Cursor)
 
-**认证方式**：OAuth ／ 个人密钥请求头 ／ 其他
+**Auth method / 认证方式**: OAuth / Personal key header / Other
 
-**发生了什么**：（脱敏错误文本＋HTTP 状态码；**禁止**附密钥、账户邮件、内部路径、完整会话）
+**What happened / 发生了什么**:
+(Redacted error text + HTTP status. **Never** attach API keys, emails, internal paths, or full transcripts.)
 
-**时间**：（尽量带时区）
+**Timestamp / 时间**: (with timezone)
 
-**最小复现**：（哪一步开始失败：添加配置／授权／ga_ping／检索／读取）
+**Minimal repro / 最小复现**: (Which step failed: config / OAuth / `ga_ping` / search / read)
 
-**你已试过**：（避免重复建议）
+**What you tried / 你已试过**:
