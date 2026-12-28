@@ -103,7 +103,7 @@ Send this single sentence to your AI client (Claude Code, Cursor, Windsurf, Code
 
 > Connect me to the GameAnima MCP (`https://gameanima.com/mcp`), write the config for your client, guide me through OAuth sign-in, and verify the connection.
 
-- **12 scenario prompts & tool mapping** (draft a new game, diagnose balance, design a system, write dialogue, etc.): [gameanima.com/public/usage.html](https://gameanima.com/public/usage.html) (Chinese page)
+- **12 scenario prompts & tool mapping** (draft a new game, diagnose balance, design a system, write dialogue, etc.): [gameanima.com/public/usage.html?lang=en](https://gameanima.com/public/usage.html?lang=en)
 - **Official access docs** (same entry as the "Connect MCP" button on gameanima.com): [gameanima.com/public/en/docs.html](https://gameanima.com/public/en/docs.html)
 
 Prerequisite: a GameAnima account with MCP access permission (not every registered account has access immediately).

@@ -105,7 +105,7 @@ MCP（Model Context Protocol）是讓 AI 用戶端標準化接入外部工具與
 
 > 幫我接入遊戲魂 MCP（`https://gameanima.com/mcp`），按你的用戶端格式寫入設定，引導我完成 OAuth 登入授權，並驗證連線。
 
-- **12 類高頻場景提示詞與工具對照**（寫新遊戲草案 / 查數值平衡 / 寫系統方案 / 寫對白台詞等）：[gameanima.com/public/usage.html](https://gameanima.com/public/usage.html)
+- **12 類高頻場景提示詞與工具對照**（寫新遊戲草案 / 查數值平衡 / 寫系統方案 / 寫對白台詞等）：[gameanima.com/public/usage.html?lang=zh-Hant-TW](https://gameanima.com/public/usage.html?lang=zh-Hant-TW)
 - **官方接入文檔**（與官網首頁「接入 MCP」按鈕同一入口）：[gameanima.com/public/zh-Hant-TW/docs.html](https://gameanima.com/public/zh-Hant-TW/docs.html)
 
 > [!NOTE]
