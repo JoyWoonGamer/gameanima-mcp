@@ -1,4 +1,4 @@
-# GameAnima MCP
+# GameAnima MCP — Give your AI a game design brain
 
 ![GameAnima MCP](https://img.shields.io/badge/MCP-server-blue) ![license](https://img.shields.io/badge/license-limited--access-orange) ![protocol](https://img.shields.io/badge/protocol-MCP-blueviolet) ![docs](https://img.shields.io/badge/docs-中文%20%7C%20EN-green) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-active-brightgreen)](https://registry.modelcontextprotocol.io/v0/servers/com.gameanima%2Fmcp/versions/0.1.2051)
 
