@@ -6,6 +6,7 @@
 
 - 仓库门面全面改英文：About 简介换为新品牌副标与定位说明，官网链接指向英文版公开文档（`/public/en/docs.html`），topics 去掉 `game-development`、`case-study`，补 `gamedev`、`mcp-server`。
 - 社交预览封面图重制为英文版（1280×640）：主标题、副标题与三个能力标签全部换英文，版式与图谱画面不变。
+- 三语 README 标题挂上最新品牌副标：英文 `GameAnima MCP — Give your AI a game design brain`，简中「游戏魂 MCP · GameAnima MCP — 让你的 AI 拥有游戏设计的大脑」，繁中同句繁体版。
 
 ## 2026-12-22
 
