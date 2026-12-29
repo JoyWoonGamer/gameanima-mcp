@@ -28,6 +28,7 @@ MCP（Model Context Protocol）是让 AI 客户端标准化接入外部工具与
 - [文档导航](#文档导航)
 - [真实示例](#真实示例)
 - [快速接入](#快速接入)
+- [本地项目画像（可选钩子）](#本地项目画像可选钩子)
 - [数据与权限](#数据与权限)
 - [反馈与安全](#反馈与安全)
 - [许可与服务条款](#许可与服务条款)
@@ -134,6 +135,11 @@ opencode mcp add gameanima --url https://gameanima.com/mcp --header "Authorizati
 ```
 
 「支持」状态以[客户端接入说明](docs/clients/README.md)为准：表里列出的客户端可用；其余客户端按通用配置接远程 MCP 即可。
+
+## 本地项目画像（可选钩子）
+
+一个即插即用的会话钩子：第一次在某个 git 仓开会话时自动建好 `.gameanima/`（项目画像＋决策表），
+全部留在本机、永不进 git。→ [hooks/README.zh.md](hooks/README.zh.md)
 
 ## 数据与权限
 

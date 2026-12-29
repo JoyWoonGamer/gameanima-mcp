@@ -28,6 +28,7 @@ MCP (Model Context Protocol) is an open protocol that lets AI clients connect to
 - [Documentation map](#documentation-map)
 - [Real examples](#real-examples)
 - [Quick start](#quick-start)
+- [Local project profile (optional hook)](#local-project-profile-optional-hook)
 - [Data & permissions](#data--permissions)
 - [Feedback & security](#feedback--security)
 - [License & terms](#license--terms)
@@ -131,6 +132,12 @@ opencode mcp add gameanima --url https://gameanima.com/mcp --header "Authorizati
 ```
 
 "Supported" status follows the [client setup guide](docs/en/clients/README.md): the clients listed there work as described; for anything else, connect it as a remote MCP server using the generic config.
+
+## Local project profile (optional hook)
+
+A drop-in session hook that creates `.gameanima/` (profile + decision log) the first time
+you open a session in a git repo — local-only: never uploaded, never enters git.
+→ [hooks/README.md](hooks/README.md)
 
 ## Data & permissions
 

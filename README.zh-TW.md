@@ -28,6 +28,7 @@ MCP（Model Context Protocol）是讓 AI 用戶端標準化接入外部工具與
 - [文檔導航](#文檔導航)
 - [真實示例](#真實示例)
 - [快速接入](#快速接入)
+- [本機專案畫像（選配鉤子）](#本機專案畫像選配鉤子)
 - [資料與權限](#資料與權限)
 - [回饋與安全](#回饋與安全)
 - [許可與服務條款](#許可與服務條款)
@@ -134,6 +135,11 @@ opencode mcp add gameanima --url https://gameanima.com/mcp --header "Authorizati
 ```
 
 「支援」狀態以[用戶端接入說明](docs/zh-TW/clients/README.md)為準：表裡列出的用戶端可用；其餘用戶端按通用配置接遠端 MCP 即可。
+
+## 本機專案畫像（選配鉤子）
+
+一個即插即用的工作階段鉤子：第一次在某個 git 倉開啟工作階段時自動建好 `.gameanima/`（專案畫像＋決策表），
+全部留在本機、永不進 git。→ [hooks/README.zh-TW.md](hooks/README.zh-TW.md)
 
 ## 資料與權限
 

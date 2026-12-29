@@ -2,6 +2,10 @@
 
 本仓面向使用者的可见变化。按日期倒序，只写「你能看到什么变了」，不写内部推进过程。
 
+## 2026-12-29
+
+- 新增可选的本地项目画像钩子：`hooks/profile-bootstrap.mjs`。第一次在某个 git 仓开会话时自动建好 `.gameanima/`（项目画像＋决策表），让 agent 带着项目情况来问游戏魂；全部留在本机、不进 git、可单仓关闭。见 [hooks/README.zh.md](hooks/README.zh.md)。
+
 ## 2026-12-28
 
 - 仓库门面全面改英文：About 简介换为新品牌副标与定位说明，官网链接指向英文版公开文档（`/public/en/docs.html`），topics 去掉 `game-development`、`case-study`，补 `gamedev`、`mcp-server`。

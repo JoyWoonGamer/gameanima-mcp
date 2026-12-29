@@ -4,6 +4,10 @@
 
 User-visible changes to the GameAnima MCP public access kit, in reverse chronological order.
 
+## 2026-12-29
+
+- Added an optional local project-profile hook (`hooks/profile-bootstrap.mjs`): the first time you open a session in a git repo it creates `.gameanima/` (profile + decision log) so your agent asks GameAnima with your project context in mind. Stays local — never uploaded, never enters git — can be disabled per repo. See [hooks/README.md](hooks/README.md).
+
 ## 2026-12-28
 
 - **English-first repository experience**: translated top-level `CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md`, and issue templates to English (Chinese originals moved to `*.zh.md`); renamed `skills/en/安装说明.md` to `skills/en/install.md`.
