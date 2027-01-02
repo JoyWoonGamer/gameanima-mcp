@@ -6,6 +6,15 @@ User-visible changes to the GameAnima MCP public access kit, in reverse chronolo
 
 > For news about the service itself — new knowledge-base content and features going live — see the [GameAnima site updates](https://gameanima.com/public/en/docs.html#changelog). This file covers changes to the kit in this repository only.
 
+## 2027-01-02
+
+- **New: Godot Design Assistant addon (v0.1, pre-release)** under [`godot/`](godot/README.md). An in-editor panel
+  (Godot 4.3+) that talks directly to the remote MCP endpoint over plain HTTPS — no companion server, pure
+  GDScript. First two areas: ask a design question (`ga_recall`) and check the plan ledger (`ga_plan_check`).
+  English/Chinese UI, content language follows the UI. Verified end-to-end with Godot headless against the live
+  endpoint. This is a design-decision assistant, not editor automation. MIT-licensed addon; server/knowledge
+  base remain closed.
+
 ## 2026-12-29
 
 - Added an optional local project-profile hook (`hooks/profile-bootstrap.mjs`): the first time you open a session in a git repo it creates `.gameanima/` (profile + decision log) so your agent asks GameAnima with your project context in mind. Stays local — never uploaded, never enters git — can be disabled per repo. See [hooks/README.md](hooks/README.md).

@@ -4,6 +4,13 @@
 
 > 站点动态（新内容与新功能上线）见 [游戏魂站点更新记录](https://gameanima.com/public/docs.html#changelog)。本文件只记本仓接入包自身的变化。
 
+## 2027-01-02
+
+- **新增：Godot 设计助手插件（v0.1，预发布）**，见 [`godot/`](godot/README.md)。一个跑在 Godot 4.3+ 编辑器里的
+  面板，直连远程 MCP 端点（纯 HTTPS）——无需配套服务器、纯 GDScript。先做两块：问一句（`ga_recall`）与查方案账
+  （`ga_plan_check`）。界面中英双语，内容语言跟随界面。已在真实端点上用 Godot 无头端到端验证。这是设计决策助手，
+  不是编辑器操控。插件 MIT 许可；服务端与知识库仍闭源。
+
 ## 2026-12-29
 
 - 新增可选的本地项目画像钩子：`hooks/profile-bootstrap.mjs`。第一次在某个 git 仓开会话时自动建好 `.gameanima/`（项目画像＋决策表），让 agent 带着项目情况来问游戏魂；全部留在本机、不进 git、可单仓关闭。见 [hooks/README.zh.md](hooks/README.zh.md)。

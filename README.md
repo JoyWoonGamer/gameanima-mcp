@@ -84,6 +84,7 @@ Authentication prefers OAuth browser authorization (`PKCE`, `mcp:access`), with 
 | [skills/en/install.md](skills/en/install.md) | Expert skill package: download the ZIP and install it into your own client |
 | [docs/en/security-and-privacy.md](docs/en/security-and-privacy.md) | Data flow, permissions, privacy boundaries |
 | [examples/demos/en/](examples/demos/en/) | Five real production call demos |
+| [godot/README.md](godot/README.md) | Godot editor addon (design assistant panel; MIT, optional) |
 | [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributing, changelog, security policy, code of conduct |
 
 ## Real examples
