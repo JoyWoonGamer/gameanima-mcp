@@ -1,0 +1,16 @@
+# Godot 4 .gitignore (subset for this addon)
+# Reimportable / cache, exports, system junk, editor state.
+.godot/
+*.import
+export.cfg
+export_presets.cfg
+*.translation
+.import/
+export_credentials.cfg
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

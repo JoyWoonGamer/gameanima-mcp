@@ -113,8 +113,8 @@ func _build_ui() -> void:
 	add_child(lang_row)
 
 	var tabs := TabContainer.new()
-	tabs.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	tabs.custom_minimum_size = Vector2(0, 190)
+	tabs.size_flags_vertical = Control.SIZE_FILL
+	tabs.custom_minimum_size = Vector2(0, 96)
 	add_child(tabs)
 
 	# --- Ask tab ---
@@ -136,6 +136,7 @@ func _build_ui() -> void:
 	var dom_row := HBoxContainer.new()
 	_domain_opt = OptionButton.new()
 	_domain_opt.add_item("auto", 0); _domain_opt.add_item("numeric", 1); _domain_opt.add_item("system", 2)
+	_domain_opt.selected = 1  # 默认 numeric（多数决策是数值）；用户可切
 	dom_row.add_child(_domain_opt)
 	_decide_btn = Button.new(); _decide_btn.pressed.connect(_on_decide); dom_row.add_child(_decide_btn)
 	dec_v.add_child(dom_row)
@@ -318,7 +319,10 @@ func _render_recall(p: Dictionary) -> String:
 		for it in p["items"]:
 			if typeof(it) == TYPE_DICTIONARY:
 				var d: Dictionary = it
-				lines.append("[b]%s[/b]\n%s\n%s\n" % [str(d.get("name", d.get("title", ""))), str(d.get("snip", "")), str(d.get("url", ""))])
+				var en_name := str(d.get("title", ""))
+				var zh_name := str(d.get("name", ""))
+				var nm := en_name if (_lang == "en" and en_name != "") else (zh_name if zh_name != "" else en_name)
+				lines.append("[b]%s[/b]\n%s\n%s\n" % [nm, str(d.get("snip", "")), str(d.get("url", ""))])
 		return _T("empty") if lines.size() == 0 else "\n".join(lines)
 	return JSON.stringify(p)
 
