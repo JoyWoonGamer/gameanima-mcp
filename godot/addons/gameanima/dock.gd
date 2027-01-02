@@ -37,6 +37,7 @@ var _save_btn: Button
 var _clear_btn: Button
 var _ask_btn: Button
 var _check_btn: Button
+var _lang_btn: OptionButton
 
 func set_client(c: RefCounted) -> void:
 	_client = c
@@ -64,6 +65,17 @@ func _build_ui() -> void:
 	_clear_btn.pressed.connect(_on_clear_key)
 	key_row.add_child(_clear_btn)
 	add_child(key_row)
+
+	var lang_row := HBoxContainer.new()
+	var lang_label := Label.new()
+	lang_label.text = "Lang"
+	lang_row.add_child(lang_label)
+	_lang_btn = OptionButton.new()
+	_lang_btn.add_item("English", 0)
+	_lang_btn.add_item("中文", 1)
+	_lang_btn.item_selected.connect(_on_lang_selected)
+	lang_row.add_child(_lang_btn)
+	add_child(lang_row)
 
 	_q_edit = LineEdit.new()
 	add_child(_q_edit)
@@ -101,8 +113,14 @@ func _apply_lang() -> void:
 	_ask_btn.text = _T("ask")
 	_plan_edit.placeholder_text = _T("plan_module")
 	_check_btn.text = _T("check")
+	if _lang_btn:
+		_lang_btn.selected = 1 if _lang == "zh" else 0
 	if _client:
 		_key_edit.text = _client.get_api_key()
+
+func _on_lang_selected(idx: int) -> void:
+	_lang = "en" if idx == 0 else "zh"
+	_apply_lang()
 
 func _on_save_key() -> void:
 	_client.set_api_key(_key_edit.text.strip_edges())
