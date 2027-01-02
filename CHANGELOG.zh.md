@@ -2,6 +2,8 @@
 
 本仓面向使用者的可见变化。按日期倒序，只写「你能看到什么变了」，不写内部推进过程。
 
+> 站点动态（新内容与新功能上线）见 [游戏魂站点更新记录](https://gameanima.com/public/docs.html#changelog)。本文件只记本仓接入包自身的变化。
+
 ## 2026-12-29
 
 - 新增可选的本地项目画像钩子：`hooks/profile-bootstrap.mjs`。第一次在某个 git 仓开会话时自动建好 `.gameanima/`（项目画像＋决策表），让 agent 带着项目情况来问游戏魂；全部留在本机、不进 git、可单仓关闭。见 [hooks/README.zh.md](hooks/README.zh.md)。
