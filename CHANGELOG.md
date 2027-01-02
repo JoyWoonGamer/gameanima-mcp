@@ -8,6 +8,11 @@ User-visible changes to the GameAnima MCP public access kit, in reverse chronolo
 
 ## 2027-01-02
 
+- **Godot Design Assistant addon → v0.2 (four areas).** The panel now has four tabs: Ask (`ga_recall`),
+  Plan (`ga_plan_check`), **Decide** (`ga_decide` — structured candidates/recomputation/evidence, with an
+  optional facts field and a clear "still need these facts" list), and **Roles & SOP** (`ga_role` /
+  `ga_sop`). Still pure GDScript, direct remote MCP, no companion server. Verified headless on Godot 4.7.2
+  across all paths (recall zh/en, plan, decide complete + missing-facts, role, SOP list + single).
 - **New: Godot Design Assistant addon (v0.1, pre-release)** under [`godot/`](godot/README.md). An in-editor panel
   (Godot 4.3+) that talks directly to the remote MCP endpoint over plain HTTPS — no companion server, pure
   GDScript. First two areas: ask a design question (`ga_recall`) and check the plan ledger (`ga_plan_check`).

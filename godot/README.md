@@ -10,14 +10,18 @@ without leaving the editor. It talks **directly** to GameAnima's remote MCP endp
 Interface text is available in **English and Chinese**; content language follows the interface language
 (the knowledge base is served in `en` / `zh-CN` / `zh-Hant-TW`).
 
-## What it does (v0.1 — first two areas)
+## What it does (v0.2 — four areas)
 
-| Area | Tool | Purpose |
+The panel has four tabs:
+
+| Tab | Tool | Purpose |
 |---|---|---|
-| Ask a question | `ga_recall` (via `ga_route`) | Pull sourced design entries and decision notes |
-| Plan ledger | `ga_plan_check` | Check whether a module has a plan and what parameters were fixed |
+| Ask | `ga_recall` (via `ga_route`) | Pull sourced design entries and decision notes |
+| Plan | `ga_plan_check` | Check whether a module has a plan and what parameters were fixed |
+| Decide | `ga_decide` | Structured decision: candidates, recomputation, evidence, boundaries. Optionally pass facts (`target_score=1000; turns=8; legal_trajectory=true`); if info is missing it lists exactly which facts are still needed |
+| Roles & SOP | `ga_role` / `ga_sop` | Fetch a role's duties & workflow, browse the SOP list and read any SOP |
 
-Deeper areas (`ga_decide` structured decisions, `ga_role` / `ga_sop` workflows) are planned for a later version.
+Deep knowledge-base access is tied to your account tier; the panel works for basic queries with your key.
 
 ## Requirements
 
