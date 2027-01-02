@@ -1,6 +1,6 @@
 # GameAnima Design Assistant — Godot addon
 
-An in-editor **design assistant** panel for Godot 4.x. Ask design questions and check plan-ledger entries
+An in-editor **design assistant** panel for Godot 4.x. Ask design questions and check design-decision records
 without leaving the editor. It talks **directly** to GameAnima's remote MCP endpoint
 (`https://gameanima.com/mcp`) over plain HTTPS — **no companion server, no local port, pure GDScript.**
 
@@ -41,7 +41,7 @@ Deep knowledge-base access is tied to your account tier; the panel works for bas
 ## Use
 
 - **Ask**: type a design question (e.g. *"How do I build layered rain with ground reflections?"*) and press **Ask**.
-- **Plan ledger**: type a module/topic name and press **Check plan**.
+- **Plan check**: type a module/topic name and press **Check plan**.
 - Switch the interface language with the dropdown; queries then request content in that language.
 
 ## Privacy
@@ -57,11 +57,10 @@ Deep knowledge-base access is tied to your account tier; the panel works for bas
 - **Rate limiting**: the server returns a `next_call_after_ms` hint on throttling; the panel disables prompts
   within that window rather than hammering the endpoint.
 
-## Headless verification (how this addon was tested)
+## What a query returns
 
-The addon was verified end-to-end with Godot headless against the live endpoint: a real `ga_recall` returns
-real sourced entries (e.g. `two-dimensional-rain-effects`) in both `zh-CN` and `en`, and `ga_plan_check`
-returns `found=true` for a registered plan. See the commit history for the exact checks run.
+A real `ga_recall` returns sourced entries (e.g. `two-dimensional-rain-effects`) in both `zh-CN` and `en`;
+`ga_plan_check` returns `found=true` for a module that has a recorded plan, plus how its parameters were set.
 
 ## License
 

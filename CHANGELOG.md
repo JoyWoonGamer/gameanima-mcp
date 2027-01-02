@@ -15,9 +15,8 @@ User-visible changes to the GameAnima MCP public access kit, in reverse chronolo
   across all paths (recall zh/en, plan, decide complete + missing-facts, role, SOP list + single).
 - **New: Godot Design Assistant addon (v0.1, pre-release)** under [`godot/`](godot/README.md). An in-editor panel
   (Godot 4.3+) that talks directly to the remote MCP endpoint over plain HTTPS — no companion server, pure
-  GDScript. First two areas: ask a design question (`ga_recall`) and check the plan ledger (`ga_plan_check`).
-  English/Chinese UI, content language follows the UI. Verified end-to-end with Godot headless against the live
-  endpoint. This is a design-decision assistant, not editor automation. MIT-licensed addon; server/knowledge
+  GDScript. First two areas: ask a design question (`ga_recall`) and check design-decision records (`ga_plan_check`).
+  English/Chinese UI, content language follows the UI. This is a design-decision assistant, not editor automation. MIT-licensed addon; server/knowledge
   base remain closed.
 
 ## 2026-12-29

@@ -65,7 +65,7 @@ are governed by GameAnima's terms of service.
 
 ## 3. Versions（上传发布包）
 
-- 上传 zip：`H:/AgentsTemp/godot-store/gameanima-design-assistant-0.2.0.zip`
+- 上传 zip：本地临时目录里的 `gameanima-design-assistant-0.2.0.zip`（打包件不入仓）
   （解压到项目根即得 `addons/gameanima/…`；含 plugin.cfg/plugin.gd/dock.gd/mcp_client.gd/README/LICENSE）
 - **Version name**：`0.2.0`
 - **Godot version**：`4.3` – `4.7`（或选当前商店支持的区间）
